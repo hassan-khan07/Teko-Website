@@ -1,0 +1,906 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "redirects": [
+    {
+      "source": "/privacy-policy",
+      "destination": "/privacy",
+      "permanent": true
+    },
+    {
+      "source": "/custom-systems",
+      "destination": "/services/technical-supports",
+      "permanent": true
+    },
+    {
+      "source": "/industries",
+      "destination": "/sectors#industries",
+      "permanent": true
+    },
+    {
+      "source": "/new-products",
+      "destination": "/sectors",
+      "permanent": true
+    },
+    {
+      "source": "/r-d",
+      "destination": "/about/facilities#rd",
+      "permanent": true
+    },
+    {
+      "source": "/facilities",
+      "destination": "/about/facilities",
+      "permanent": true
+    },
+    {
+      "source": "/flow-pressure-and-level-measurement",
+      "destination": "/products/flow-pressure-and-level-measurement",
+      "permanent": true
+    },
+    {
+      "source": "/tempeartaure-and-humidity-measurement",
+      "destination": "/products/temperature-and-humidity-measurement",
+      "permanent": true
+    },
+    {
+      "source": "/position-speed-and-acceleration-measurement",
+      "destination": "/products/position-speed-and-acceleration-measurement",
+      "permanent": true
+    },
+    {
+      "source": "/force-measurement",
+      "destination": "/products/force-measurement",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us-2",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/about-us",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/analytical-instumentation",
+      "destination": "/products#measurement",
+      "permanent": true
+    },
+    {
+      "source": "/electrical-measurement",
+      "destination": "/products/electrical-measurement",
+      "permanent": true
+    },
+    {
+      "source": "/optical-and-acoustic-measurement",
+      "destination": "/products/optical-and-acoustic-measurement",
+      "permanent": true
+    },
+    {
+      "source": "/metrology-and-tets-equipment",
+      "destination": "/products#measurement",
+      "permanent": true
+    },
+    {
+      "source": "/inspection-and-monitoring",
+      "destination": "/products#measurement",
+      "permanent": true
+    },
+    {
+      "source": "/laboratory-equipment",
+      "destination": "/products#measurement",
+      "permanent": true
+    },
+    {
+      "source": "/optical-component",
+      "destination": "/products#measurement",
+      "permanent": true
+    },
+    {
+      "source": "/service-robotics",
+      "destination": "/products/service-robotics",
+      "permanent": true
+    },
+    {
+      "source": "/industrial-robotics",
+      "destination": "/products/industrial-robotics",
+      "permanent": true
+    },
+    {
+      "source": "/automation",
+      "destination": "/products/automation",
+      "permanent": true
+    },
+    {
+      "source": "/industrial-computing",
+      "destination": "/products#automation",
+      "permanent": true
+    },
+    {
+      "source": "/industrial-software",
+      "destination": "/products#automation",
+      "permanent": true
+    },
+    {
+      "source": "/energy-production-and-distribution",
+      "destination": "/products#electrical",
+      "permanent": true
+    },
+    {
+      "source": "/electronic-components",
+      "destination": "/sectors/industrial-manufacturing#products",
+      "permanent": true
+    },
+    {
+      "source": "/cables-connectors-enclosures",
+      "destination": "/sectors/strategic-government#products",
+      "permanent": true
+    },
+    {
+      "source": "/switches-and-relays",
+      "destination": "/products#electrical",
+      "permanent": true
+    },
+    {
+      "source": "/power-supplies",
+      "destination": "/products#electrical",
+      "permanent": true
+    },
+    {
+      "source": "/motors-and-motor-control",
+      "destination": "/products#electrical",
+      "permanent": true
+    },
+    {
+      "source": "/bearings-and-linear-guides",
+      "destination": "/products#mechanical",
+      "permanent": true
+    },
+    {
+      "source": "/mechanical-transmission",
+      "destination": "/products#mechanical",
+      "permanent": true
+    },
+    {
+      "source": "/actuators-and-positioning-systems",
+      "destination": "/products#mechanical",
+      "permanent": true
+    },
+    {
+      "source": "/pumps",
+      "destination": "/products#mechanical",
+      "permanent": true
+    },
+    {
+      "source": "/compressors",
+      "destination": "/products#mechanical",
+      "permanent": true
+    },
+    {
+      "source": "/hydraulic-and-pneumatic-actuators",
+      "destination": "/products#mechanical",
+      "permanent": true
+    },
+    {
+      "source": "/valves",
+      "destination": "/products#mechanical",
+      "permanent": true
+    },
+    {
+      "source": "/pipes-tubes-and-fittings",
+      "destination": "/products#mechanical",
+      "permanent": true
+    },
+    {
+      "source": "/filters-and-separators",
+      "destination": "/products#mechanical",
+      "permanent": true
+    },
+    {
+      "source": "/semi-finished-products",
+      "destination": "/products#materials",
+      "permanent": true
+    },
+    {
+      "source": "/lubrication",
+      "destination": "/products#mechanical",
+      "permanent": true
+    },
+    {
+      "source": "/hand-tools-power-tools",
+      "destination": "/products#tools",
+      "permanent": true
+    },
+    {
+      "source": "/automotive-maintenance-equipment",
+      "destination": "/products#tools",
+      "permanent": true
+    },
+    {
+      "source": "/auto-body-shop-equipment",
+      "destination": "/products#tools",
+      "permanent": true
+    },
+    {
+      "source": "/standard-mechanical-components",
+      "destination": "/products#mechanical",
+      "permanent": true
+    },
+    {
+      "source": "/machining-centers",
+      "destination": "/products#machine-tools",
+      "permanent": true
+    },
+    {
+      "source": "/finishing-machines",
+      "destination": "/products#machine-tools",
+      "permanent": true
+    },
+    {
+      "source": "/cutting-tools",
+      "destination": "/products#tools",
+      "permanent": true
+    },
+    {
+      "source": "/machine-tool-accessories",
+      "destination": "/products#tools",
+      "permanent": true
+    },
+    {
+      "source": "/additive-manufacuring-3d-printing",
+      "destination": "/products#machine-tools",
+      "permanent": true
+    },
+    {
+      "source": "/cutting-machines",
+      "destination": "/products#machine-tools",
+      "permanent": true
+    },
+    {
+      "source": "/forming-machines",
+      "destination": "/products#machine-tools",
+      "permanent": true
+    },
+    {
+      "source": "/plastics-processing",
+      "destination": "/products#machine-tools",
+      "permanent": true
+    },
+    {
+      "source": "/textile-machinery",
+      "destination": "/products#machine-tools",
+      "permanent": true
+    },
+    {
+      "source": "/other-manufacturing-equipment",
+      "destination": "/products#machine-tools",
+      "permanent": true
+    },
+    {
+      "source": "/surface-treatment-equipment",
+      "destination": "/products#machine-tools",
+      "permanent": true
+    },
+    {
+      "source": "/surface-treatment",
+      "destination": "/products#machine-tools",
+      "permanent": true
+    },
+    {
+      "source": "/welding-and-assembly",
+      "destination": "/products#machine-tools",
+      "permanent": true
+    },
+    {
+      "source": "/printing-marking-and-engraving",
+      "destination": "/products#machine-tools",
+      "permanent": true
+    },
+    {
+      "source": "/furnaces-and-heat-treatment",
+      "destination": "/products#machine-tools",
+      "permanent": true
+    },
+    {
+      "source": "/heat-exchangers-and-refrigeration",
+      "destination": "/products#machine-tools",
+      "permanent": true
+    },
+    {
+      "source": "/mixing-and-dosing",
+      "destination": "/products#machine-tools",
+      "permanent": true
+    },
+    {
+      "source": "/meat-processing",
+      "destination": "/products#food",
+      "permanent": true
+    },
+    {
+      "source": "/fish-processing",
+      "destination": "/products#food",
+      "permanent": true
+    },
+    {
+      "source": "/fruit-and-vegetable-processing",
+      "destination": "/products#food",
+      "permanent": true
+    },
+    {
+      "source": "/grain-processing-and-pasta-making",
+      "destination": "/products#food",
+      "permanent": true
+    },
+    {
+      "source": "/dairy-processing",
+      "destination": "/products#food",
+      "permanent": true
+    },
+    {
+      "source": "/bakery-pastry",
+      "destination": "/products#food",
+      "permanent": true
+    },
+    {
+      "source": "/other-food-machinery",
+      "destination": "/products#food",
+      "permanent": true
+    },
+    {
+      "source": "/packing-and-packaging",
+      "destination": "/products#food",
+      "permanent": true
+    },
+    {
+      "source": "/handling-and-lifting",
+      "destination": "/products#handling",
+      "permanent": true
+    },
+    {
+      "source": "/conveying",
+      "destination": "/products#handling",
+      "permanent": true
+    },
+    {
+      "source": "/storage",
+      "destination": "/products#handling",
+      "permanent": true
+    },
+    {
+      "source": "/air-treatment-and-noise-management",
+      "destination": "/products#environment",
+      "permanent": true
+    },
+    {
+      "source": "/water-treatment",
+      "destination": "/products#environment",
+      "permanent": true
+    },
+    {
+      "source": "/waste-treatment",
+      "destination": "/products#environment",
+      "permanent": true
+    },
+    {
+      "source": "/personal-peotective-equipment",
+      "destination": "/products#environment",
+      "permanent": true
+    },
+    {
+      "source": "/building-security-and-machine-safety",
+      "destination": "/products#environment",
+      "permanent": true
+    },
+    {
+      "source": "/cleaning-and-hygiene",
+      "destination": "/products#environment",
+      "permanent": true
+    },
+    {
+      "source": "/industrail-building-equipment",
+      "destination": "/products#construction",
+      "permanent": true
+    },
+    {
+      "source": "/construction-and-mining-equipment",
+      "destination": "/products#construction",
+      "permanent": true
+    },
+    {
+      "source": "/production-of-building-materials",
+      "destination": "/products#construction",
+      "permanent": true
+    },
+    {
+      "source": "/construction-tools",
+      "destination": "/products#construction",
+      "permanent": true
+    },
+    {
+      "source": "/air-amplifier-systems",
+      "destination": "/products/air-amplifier-systems",
+      "permanent": true
+    },
+    {
+      "source": "/gas-booster-systems",
+      "destination": "/products/gas-booster-systems",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-vessels",
+      "destination": "/products/pressure-vessels",
+      "permanent": true
+    },
+    {
+      "source": "/oilfield-products",
+      "destination": "/products/oilfield-products",
+      "permanent": true
+    },
+    {
+      "source": "/aerospace",
+      "destination": "/industries/aerospace",
+      "permanent": true
+    },
+    {
+      "source": "/automotive",
+      "destination": "/industries/automotive",
+      "permanent": true
+    },
+    {
+      "source": "/capital-goods",
+      "destination": "/industries/capital-goods",
+      "permanent": true
+    },
+    {
+      "source": "/energy",
+      "destination": "/industries/energy",
+      "permanent": true
+    },
+    {
+      "source": "/railways",
+      "destination": "/industries/railways",
+      "permanent": true
+    },
+    {
+      "source": "/oil-gas",
+      "destination": "/industries/oil-gas",
+      "permanent": true
+    },
+    {
+      "source": "/application-finder",
+      "destination": "/products/application-finder",
+      "permanent": true
+    },
+    {
+      "source": "/power-systems-rd-center",
+      "destination": "/about/facilities/power-systems-rd-center",
+      "permanent": true
+    },
+    {
+      "source": "/information-network-rd-center",
+      "destination": "/about/facilities/information-network-rd-center",
+      "permanent": true
+    },
+    {
+      "source": "/iot-rd-center",
+      "destination": "/about/facilities/iot-rd-center",
+      "permanent": true
+    },
+    {
+      "source": "/analysis-technology-research-center",
+      "destination": "/about/facilities/analysis-technology-research-center",
+      "permanent": true
+    },
+    {
+      "source": "/energy-and-electronics-materials-laboratory",
+      "destination": "/about/facilities/energy-and-electronics-materials-laboratory",
+      "permanent": true
+    },
+    {
+      "source": "/optical-communications-laboratory",
+      "destination": "/about/facilities/optical-communications-laboratory",
+      "permanent": true
+    },
+    {
+      "source": "/transmission-devices-laboratory",
+      "destination": "/about/facilities/transmission-devices-laboratory",
+      "permanent": true
+    },
+    {
+      "source": "/power-device-development-division",
+      "destination": "/about/facilities/power-device-development-division",
+      "permanent": true
+    },
+    {
+      "source": "/cyber-security-rd-office",
+      "destination": "/about/facilities/cyber-security-rd-office",
+      "permanent": true
+    },
+    {
+      "source": "/turnkey-projects",
+      "destination": "/projects#turnkey",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies",
+      "destination": "/projects",
+      "permanent": true
+    },
+    {
+      "source": "/corporate",
+      "destination": "/about/company",
+      "permanent": true
+    },
+    {
+      "source": "/people-and-talent",
+      "destination": "/about/careers",
+      "permanent": true
+    },
+    {
+      "source": "/tekogroup",
+      "destination": "/about/group",
+      "permanent": true
+    },
+    {
+      "source": "/cryogenic-vacuum-systems",
+      "destination": "/products/cryogenic-vacuum-systems",
+      "permanent": true
+    },
+    {
+      "source": "/marine-equipment",
+      "destination": "/products#construction",
+      "permanent": true
+    },
+    {
+      "source": "/emi-rfi-shielding",
+      "destination": "/products#electrical",
+      "permanent": true
+    },
+    {
+      "source": "/metal-alloys",
+      "destination": "/products/materials",
+      "permanent": true
+    },
+    {
+      "source": "/forging-machining",
+      "destination": "/services/forging-machining-services",
+      "permanent": true
+    },
+    {
+      "source": "/process-industry",
+      "destination": "/industries/process-industry",
+      "permanent": true
+    },
+    {
+      "source": "/research-industry",
+      "destination": "/sectors#industries",
+      "permanent": true
+    },
+    {
+      "source": "/pharmaceutical",
+      "destination": "/industries/pharmaceutical",
+      "permanent": true
+    },
+    {
+      "source": "/mining-industry",
+      "destination": "/industries/mining-industry",
+      "permanent": true
+    },
+    {
+      "source": "/our-vision",
+      "destination": "/about/company#vision",
+      "permanent": true
+    },
+    {
+      "source": "/our-mission",
+      "destination": "/about/company#vision",
+      "permanent": true
+    },
+    {
+      "source": "/brands",
+      "destination": "/about/company#brands",
+      "permanent": true
+    },
+    {
+      "source": "/subsidiaries",
+      "destination": "/about/company#subsidiaries",
+      "permanent": true
+    },
+    {
+      "source": "/innovation",
+      "destination": "/about/company#innovation",
+      "permanent": true
+    },
+    {
+      "source": "/quality-control",
+      "destination": "/about/company#quality",
+      "permanent": true
+    },
+    {
+      "source": "/social-commitments",
+      "destination": "/about/company#social",
+      "permanent": true
+    },
+    {
+      "source": "/environment",
+      "destination": "/about/company#environment",
+      "permanent": true
+    },
+    {
+      "source": "/certificates",
+      "destination": "/about/company#certificates",
+      "permanent": true
+    },
+    {
+      "source": "/press-room",
+      "destination": "/about/company#press",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "/news",
+      "permanent": true
+    },
+    {
+      "source": "/manufacturing-facilities",
+      "destination": "/about/facilities#manufacturing",
+      "permanent": true
+    },
+    {
+      "source": "/r-d-center",
+      "destination": "/about/facilities#rd",
+      "permanent": true
+    },
+    {
+      "source": "/laboratory",
+      "destination": "/about/facilities#labs",
+      "permanent": true
+    },
+    {
+      "source": "/technical-supports",
+      "destination": "/services/technical-supports",
+      "permanent": true
+    },
+    {
+      "source": "/forging-machining-services",
+      "destination": "/services/forging-machining-services",
+      "permanent": true
+    },
+    {
+      "source": "/repair-services",
+      "destination": "/services/repair-services",
+      "permanent": true
+    },
+    {
+      "source": "/installation-commissioning",
+      "destination": "/services/installation-commissioning",
+      "permanent": true
+    },
+    {
+      "source": "/supply-chain-services",
+      "destination": "/services/supply-chain-services",
+      "permanent": true
+    },
+    {
+      "source": "/process-engineering",
+      "destination": "/services#process-engineering",
+      "permanent": true
+    },
+    {
+      "source": "/maintenance",
+      "destination": "/services#maintenance",
+      "permanent": true
+    },
+    {
+      "source": "/upgrading-of-software-hardware",
+      "destination": "/services#upgrading-of-software-hardware",
+      "permanent": true
+    },
+    {
+      "source": "/digital-services",
+      "destination": "/services#digital-services",
+      "permanent": true
+    },
+    {
+      "source": "/diagnosis-and-remote-support",
+      "destination": "/services#diagnosis-and-remote-support",
+      "permanent": true
+    },
+    {
+      "source": "/advance-training",
+      "destination": "/services#advanced-training",
+      "permanent": true
+    },
+    {
+      "source": "/emi-shielding",
+      "destination": "/products/emi-shielding",
+      "permanent": true
+    },
+    {
+      "source": "/defence",
+      "destination": "/sectors/strategic-government",
+      "permanent": true
+    },
+    {
+      "source": "/power",
+      "destination": "/sectors/energy-infrastructure",
+      "permanent": true
+    },
+    {
+      "source": "/medical-new",
+      "destination": "/sectors/healthcare-medical",
+      "permanent": true
+    },
+    {
+      "source": "/oil-gas-2",
+      "destination": "/sectors/industrial-manufacturing",
+      "permanent": true
+    },
+    {
+      "source": "/industrial",
+      "destination": "/sectors/industrial-manufacturing",
+      "permanent": true
+    },
+    {
+      "source": "/sector-updates",
+      "destination": "/news",
+      "permanent": true
+    },
+    {
+      "source": "/shop",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/cart",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/checkout",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/my-account",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/transformers",
+      "destination": "/sectors/energy-infrastructure#transmission-distribution",
+      "permanent": true
+    },
+    {
+      "source": "/switchgear",
+      "destination": "/sectors/energy-infrastructure#transmission-distribution",
+      "permanent": true
+    },
+    {
+      "source": "/circuit-breakers",
+      "destination": "/sectors/energy-infrastructure#transmission-distribution",
+      "permanent": true
+    },
+    {
+      "source": "/circuit-breakers-2",
+      "destination": "/sectors/energy-infrastructure#transmission-distribution",
+      "permanent": true
+    },
+    {
+      "source": "/scada-systems",
+      "destination": "/sectors/energy-infrastructure#grid-modernization",
+      "permanent": true
+    },
+    {
+      "source": "/protection-relays",
+      "destination": "/sectors/energy-infrastructure#grid-modernization",
+      "permanent": true
+    },
+    {
+      "source": "/power-quality-monitoring",
+      "destination": "/sectors/energy-infrastructure#grid-modernization",
+      "permanent": true
+    },
+    {
+      "source": "/solar-systems",
+      "destination": "/sectors/energy-infrastructure#renewable-energy",
+      "permanent": true
+    },
+    {
+      "source": "/wind-energy",
+      "destination": "/sectors/energy-infrastructure#renewable-energy",
+      "permanent": true
+    },
+    {
+      "source": "/hybrid-solutions",
+      "destination": "/sectors/energy-infrastructure#renewable-energy",
+      "permanent": true
+    },
+    {
+      "source": "/industrial-robots",
+      "destination": "/sectors/industrial-manufacturing#automation-robotics",
+      "permanent": true
+    },
+    {
+      "source": "/automation-systems",
+      "destination": "/sectors/industrial-manufacturing#automation-robotics",
+      "permanent": true
+    },
+    {
+      "source": "/hydraulic-systems",
+      "destination": "/sectors/industrial-manufacturing#hydraulics-pneumatics",
+      "permanent": true
+    },
+    {
+      "source": "/pneumatic-systems",
+      "destination": "/sectors/industrial-manufacturing#hydraulics-pneumatics",
+      "permanent": true
+    },
+    {
+      "source": "/hydraulic-components",
+      "destination": "/sectors/industrial-manufacturing#hydraulics-pneumatics",
+      "permanent": true
+    },
+    {
+      "source": "/industrial-pumps",
+      "destination": "/sectors/industrial-manufacturing#pumps-motors-valves",
+      "permanent": true
+    },
+    {
+      "source": "/industrial-motors",
+      "destination": "/sectors/industrial-manufacturing#pumps-motors-valves",
+      "permanent": true
+    },
+    {
+      "source": "/valves-2",
+      "destination": "/sectors/industrial-manufacturing#pumps-motors-valves",
+      "permanent": true
+    },
+    {
+      "source": "/heavy-machinery",
+      "destination": "/sectors/industrial-manufacturing#industrial-machinery",
+      "permanent": true
+    },
+    {
+      "source": "/material-handling",
+      "destination": "/sectors/industrial-manufacturing#industrial-machinery",
+      "permanent": true
+    },
+    {
+      "source": "/specialized-equipment",
+      "destination": "/sectors/industrial-manufacturing#industrial-machinery",
+      "permanent": true
+    },
+    {
+      "source": "/brachytherapy-systems",
+      "destination": "/sectors/healthcare-medical#radiotherapy",
+      "permanent": true
+    },
+    {
+      "source": "/treatment-planning-systems",
+      "destination": "/sectors/healthcare-medical#radiotherapy",
+      "permanent": true
+    },
+    {
+      "source": "/mri-machines",
+      "destination": "/sectors/healthcare-medical#diagnostic-imaging",
+      "permanent": true
+    },
+    {
+      "source": "/ct-scanners",
+      "destination": "/sectors/healthcare-medical#diagnostic-imaging",
+      "permanent": true
+    },
+    {
+      "source": "/pet-ct-scanners",
+      "destination": "/sectors/healthcare-medical#diagnostic-imaging",
+      "permanent": true
+    },
+    {
+      "source": "/project",
+      "destination": "/projects",
+      "permanent": true
+    }
+  ]
+}

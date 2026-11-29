@@ -1,0 +1,5762 @@
+{
+"tempeartaure-and-humidity-measurement": {
+"title": "TEMPERATURE AND HUMIDITY MEASUREMENT",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "TEMPERATURE AND HUMIDITY MEASUREMENT"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Temperature sensors"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Thermocouples"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Connection heads"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Temperature sensor accessories"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Thermistors"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Thermowells"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Temperature transmitters"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Thermostats"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Thermometers"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Temperature indicators"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Humidity sensors"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Pyrometers"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Thermal imaging cameras"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Humidity and temperature sensors"
+}
+]
+},
+"contact-us-2": {
+"title": "Contact Us",
+"blocks": [
+{
+"t": "h",
+"l": 6,
+"x": "CONTACT US"
+},
+{
+"t": "p",
+"x": "We welcome your inquiries. Please reach out to us through any of the channels below."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Contact Us"
+},
+{
+"t": "p",
+"x": "Please fill out the form with your details and we will endeavour to answer your request as"
+},
+{
+"t": "p",
+"x": "promptly as possible."
+},
+{
+"t": "p",
+"x": "Your Name *"
+},
+{
+"t": "p",
+"x": "Last Name"
+},
+{
+"t": "p",
+"x": "Your email"
+},
+{
+"t": "p",
+"x": "Contact Number"
+},
+{
+"t": "p",
+"x": "Subject"
+},
+{
+"t": "p",
+"x": "Your message"
+},
+{
+"t": "p",
+"x": "Upload file"
+},
+{
+"t": "p",
+"x": "Are you Agree with our term & conditions? If agree then click in the box. (required)Check"
+},
+{
+"t": "p",
+"x": "Unit No.9, NW1 Main Road, RCCI Industrial Area, Islamabad Pakistan, PC: 44000"
+},
+{
+"t": "p",
+"x": "Mob: +92 322 4002634"
+},
+{
+"t": "p",
+"x": "Ph: +92-51-4499084, +92-51-4499536"
+},
+{
+"t": "p",
+"x": "Fax: +92-51-4499339"
+},
+{
+"t": "p",
+"x": "Email; info@teko.com.pk"
+},
+{
+"t": "p",
+"x": "WeChat: Teko-Group"
+},
+{
+"t": "p",
+"x": "LinkedIn: Teko Global Vision Group"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Visit Teko"
+}
+]
+},
+"position-speed-and-acceleration-measurement": {
+"title": "POSITION, SPEED AND ACCELERATION MEASUREMENT",
+"blocks": [
+{
+"t": "p",
+"x": "ENERGY & INFRASTRUCTURE"
+},
+{
+"t": "p",
+"x": "Sector Overview"
+},
+{
+"t": "p",
+"x": "Teko Global Vision Group delivers advanced energy infrastructure technology through our integrated sourcing network. We serve Pakistan's power generation, transmission, and distribution sectors with high-quality equipment and systems."
+},
+{
+"t": "p",
+"x": "A. Energy Generation"
+},
+{
+"t": "p",
+"x": "Specialized equipment for energy generation applications."
+},
+{
+"t": "p",
+"x": "Product Category"
+},
+{
+"t": "p",
+"x": "Key Products"
+},
+{
+"t": "p",
+"x": "Applications"
+},
+{
+"t": "p",
+"x": "Generation Plant Equipment"
+},
+{
+"t": "p",
+"x": "Turbines, generators, control systems, safety systems, instrumentation and control equipment"
+},
+{
+"t": "p",
+"x": "Power generation plants, industrial power, co-generation"
+},
+{
+"t": "p",
+"x": "Safety Systems"
+},
+{
+"t": "p",
+"x": "Emergency shutdown systems, containment systems, monitoring equipment, safety interlock systems"
+},
+{
+"t": "p",
+"x": "Plant safety, emergency preparedness, system protection"
+},
+{
+"t": "p",
+"x": "Special Materials"
+},
+{
+"t": "p",
+"x": "High-grade alloys, radiation shielding materials, specialized materials"
+},
+{
+"t": "p",
+"x": "Critical component manufacturing, plant infrastructure"
+},
+{
+"t": "p",
+"x": "B. Transmission & Distribution"
+},
+{
+"t": "p",
+"x": "Critical equipment for power transmission and distribution networks."
+},
+{
+"t": "p",
+"x": "Product Category"
+},
+{
+"t": "p",
+"x": "Key Products"
+},
+{
+"t": "p",
+"x": "Applications"
+},
+{
+"t": "p",
+"x": "Transformers"
+},
+{
+"t": "p",
+"x": "Power transformers (up to 132 kV), distribution transformers, special transformers, transformer components"
+},
+{
+"t": "p",
+"x": "Transmission substations, distribution networks, industrial power supply"
+},
+{
+"t": "p",
+"x": "Switchgear"
+},
+{
+"t": "p",
+"x": "Medium voltage switchgear (up to 38 kV), low voltage switchgear, metal-enclosed switchgear"
+},
+{
+"t": "p",
+"x": "Power distribution, circuit protection, substation control"
+},
+{
+"t": "p",
+"x": "Circuit Breakers"
+},
+{
+"t": "p",
+"x": "Vacuum circuit breakers, SF6 circuit breakers, air circuit breakers, high-voltage circuit breakers"
+},
+{
+"t": "p",
+"x": "Fault protection, grid protection, substation switching"
+},
+{
+"t": "p",
+"x": "C. Grid Modernization"
+},
+{
+"t": "p",
+"x": "Advanced systems for grid modernization and smart grid applications."
+},
+{
+"t": "p",
+"x": "Product Category"
+},
+{
+"t": "p",
+"x": "Key Products"
+},
+{
+"t": "p",
+"x": "Applications"
+},
+{
+"t": "p",
+"x": "SCADA Systems"
+},
+{
+"t": "p",
+"x": "Supervisory Control and Data Acquisition systems, RTUs, communication infrastructure, control center software"
+},
+{
+"t": "p",
+"x": "Grid monitoring and control, real-time data acquisition, distribution automation"
+},
+{
+"t": "p",
+"x": "Protection Relays"
+},
+{
+"t": "p",
+"x": "Distance protection relays, overcurrent relays, differential protection relays, backup protection relays"
+},
+{
+"t": "p",
+"x": "Grid protection, fault detection, asset protection"
+},
+{
+"t": "p",
+"x": "Power Quality Monitoring"
+},
+{
+"t": "p",
+"x": "Harmonics analysis systems, voltage sag detectors, power factor monitors, power quality recorders"
+},
+{
+"t": "p",
+"x": "Power quality management, grid stability, compliance monitoring"
+},
+{
+"t": "p",
+"x": "D. Renewable Energy"
+},
+{
+"t": "p",
+"x": "Complete renewable energy solutions for Pakistan's clean energy transition."
+},
+{
+"t": "p",
+"x": "Product Category"
+},
+{
+"t": "p",
+"x": "Key Products"
+},
+{
+"t": "p",
+"x": "Applications"
+},
+{
+"t": "p",
+"x": "Solar Systems"
+},
+{
+"t": "p",
+"x": "PV panels, inverters, mounting structures, monitoring systems, battery energy storage systems"
+},
+{
+"t": "p",
+"x": "Utility-scale solar farms, commercial solar, residential solar, hybrid systems"
+},
+{
+"t": "p",
+"x": "Wind Energy"
+},
+{
+"t": "p",
+"x": "Wind turbine components, wind turbines, gearboxes, generators, control systems"
+},
+{
+"t": "p",
+"x": "Utility-scale wind farms, distributed wind generation"
+},
+{
+"t": "p",
+"x": "Hybrid Solutions"
+},
+{
+"t": "p",
+"x": "Solar-wind hybrid systems, solar-storage systems, wind-storage systems, off-grid systems"
+},
+{
+"t": "p",
+"x": "Reliable power supply, remote area electrification, industrial power backup"
+}
+]
+},
+"iot-rd-center": {
+"title": "IoT R&D Center",
+"blocks": [
+{
+"t": "h",
+"l": 1,
+"x": "IoT R&D Center"
+},
+{
+"t": "h",
+"l": 4,
+"x": "OVERVIEW"
+},
+{
+"t": "p",
+"x": "In collaboration with manufacturing sites within Sumitomo Electric Groups, we promote manufacturing improvements using IoT(Internet of Things)/AI technologies such as various sensing methods, wireless communication and AI data analysis to deal with major production challenges: productivity improvement, automated inspection, predictive maintenance, and safety improvement. Our center works closely with the Production Engineering Department and the Information Systems Department to develop IoT/AI-based systems and train human resources."
+},
+{
+"t": "h",
+"l": 2,
+"x": "M2M Wireless Sensor"
+},
+{
+"t": "p",
+"x": "We develop battery-driven M2M wireless sensor to collect equipment data easily. The collected data is visualized by the IoT/AI platform system and can be used for various manufacturing improvements."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Visual Analyzer"
+},
+{
+"t": "p",
+"x": "There are two fundamental challenges in data collections on a factory floor. One is that old equipment often requires expensive modification. The other is the difficulty in collecting data regarding how workers move and operate on a factory floor. Visual Analyzer uses AI video analysis technology to extract and visualize operation information and stopping factors from camera images. For example, Visual Analyzer can automate time measurement for preparation-work to detect operation time-out and time-dispersion. For example, Visual Analyzer can automate the time measurement of setup work, detect excess work time and variation, and look back at those images to check the cause."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Automated AI Inspection"
+},
+{
+"t": "p",
+"x": "In many inspection processes, securing and developing human resources that perform visual inspection has been emerging as an issue. For that reason, we are working on automation of inspection processes using AI technology (Deep Learning *2). In addition, we are developing edge computers to reduce the cost and size of automated inspection systems."
+}
+]
+},
+"industrial-robotics": {
+"title": "INDUSTRIAL ROBOTICS",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Industrial Robotics"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Cobots"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Articulated robot"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Cartesian robot"
+},
+{
+"t": "h",
+"l": 3,
+"x": "SCARA robot"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Parallel robot"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Robotic cells"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Industrial robot"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Welding robot"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Painting robot"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Palletizing robot"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Loading robot"
+}
+]
+},
+"forging-machining-services": {
+"title": "Forging & Machining Services",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Forging & Machining Services"
+},
+{
+"t": "p",
+"x": "Why Machining for Steel Forgings?"
+},
+{
+"t": "p",
+"x": "Machining is the process of removing excess material and achieving exact dimensions as per the requirements. The process of machining converts the steel forged part into a fully finished and ready-to assemble component. Here our machining service can be separated into two parts, one is Rough Machining, and the other is Precision Machining. Rough machining mainly means some simple machining works done by machining equipment’s like drilling machine, milling machine, CNC lathes, and some other small machining equipment’s. For more accurate tolerances, precision machining will be required by CNC, which will charge you high machining cost for the high equipment cost and labour cost. So, our in-house machining service includes turning, milling, roll threading, cut threading, grinding, and die manufacturing."
+},
+{
+"t": "p",
+"x": "Our Machining Service for Steel Forgings"
+},
+{
+"t": "p",
+"x": "Although our close die forging process can provide precision forgings for our customers, when it compares with steel casting, sometimes it is still only near net shape for its process limits. So, to provide our customers net shape or finished products, fly forge can supply value-added machining service after closed die forging. This will without doubt to help our customers to save time and do control quality better."
+},
+{
+"t": "p",
+"x": "Advantages of Machining for Steel forgings in Our Company"
+},
+{
+"t": "p",
+"x": "Equipped with all kinds of advanced machining equipment’s, such as CNC, milling machine, boring machine, drilling machine, etc. So, we can provide you finished products with different machining demands after forging."
+},
+{
+"t": "p",
+"x": "Mature machining technology. In our company, in addition to forging workshop, we have an individual machining workshop, which is operated by a strong engineer team. So, you will no need to source extra machining job once you cooperate with us."
+},
+{
+"t": "p",
+"x": "Machining cost & lead time can be saved. Our machining service is provided to offer our customers better service, so compare with some machining factories, our machining price will be quite competitive. Besides, the lead time can also be ensured if both forging and machining jobs are operated in the same company."
+},
+{
+"t": "p",
+"x": "Besides machining services, Teko Forge can supply other value-added services for steel forgings, such as in-house tooling, surface treatment, heat treatment etc"
+}
+]
+},
+"laboratory": {
+"title": "Laboratory",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "State-Of-The-Art Laboratory"
+},
+{
+"t": "p",
+"x": "Our technology centre has state-of-the-art laboratory that places the centre at the forefront both nationally, and internationally in advanced manufacturing."
+},
+{
+"t": "p",
+"x": "Prototype workshop"
+},
+{
+"t": "p",
+"x": "Ultra-precision metrology laboratory"
+},
+{
+"t": "p",
+"x": "Inspection and measurement laboratory"
+},
+{
+"t": "p",
+"x": "High-performance dynamics laboratory"
+},
+{
+"t": "p",
+"x": "Composites laboratory"
+},
+{
+"t": "p",
+"x": "Laser laboratory"
+},
+{
+"t": "p",
+"x": "Machine and ultra-precision machines and processes laboratory"
+},
+{
+"t": "p",
+"x": "CNC and digital factory laboratory"
+},
+{
+"t": "p",
+"x": "Component testing laboratory"
+}
+]
+},
+"technical-supports": {
+"title": "Technical Supports",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Technical Supports"
+},
+{
+"t": "p",
+"x": "From the ground up, Teko provides solutions to engineering challenges faced in many industries including oil & gas, mechanical, environmental, geotechnical, chemical and many others. Teko has a complete staff of Engineers and Sale Technicians to design and builds complete systems per specified requirements and for any application cost effectively and efficiently. On both small and large projects, our experienced professionals work closely with our clients to achieve success, on time and on budget."
+},
+{
+"t": "p",
+"x": "We can produce multiple custom systems, such as (but not limited to):"
+},
+{
+"t": "p",
+"x": "Your custom machines"
+},
+{
+"t": "p",
+"x": "Components"
+},
+{
+"t": "p",
+"x": "Pumps"
+},
+{
+"t": "p",
+"x": "Compressors"
+},
+{
+"t": "p",
+"x": "Pressure test equipment"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Design and Engineering"
+},
+{
+"t": "p",
+"x": "Teko offers a full range of design and engineering capabilities and services to support our customers’ needs for design-in components and custom-engineered solutions. We provide complete engineering support to ensure our quality products perform to the highest standards. Our global engineering team enables us to provide engineering and technical support from anywhere in the world. Our in-house knowledge of materials, RF, microwave, and power conversion expertise, coupled with our design and engineering capabilities make us an ideal vendor-of-choice for many applications."
+}
+]
+},
+"analysis-technology-research-center": {
+"title": "Analysis Technology Research Center",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Analysis Technology Research Center"
+},
+{
+"t": "h",
+"l": 3,
+"x": "OVERVIEW"
+},
+{
+"t": "p",
+"x": "We support the manufacturing and development of our group’s products through advanced analysis and CAE (Computer Aided Engineering) technologies. Our main bases are in our Osaka, Itami and Yokohama works. We have bases in external facilities such as the Kyushu Synchrotron Light Research Center."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Strategic CAE Infrastructure Development"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Keywords: simulation, computational server, high-performance computing"
+},
+{
+"t": "p",
+"x": "The use of CAE is not simply intended to improve product development efficiency. We regard it as a key technology for attaining market competitiveness. Our efforts are directed toward infrastructure development to enhance core functionality of CAE within the Sumitomo Electric Group."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Dissemination and Promotion of CAE Analysis Technology"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Keywords: simulation, promotion, widespread, training, automatic"
+},
+{
+"t": "p",
+"x": "We promote the development and widespread use of CAE analysis techniques that are useful for product design. We work on the transfer of analysis techniques to our design departments using procedures that precisely meet designers’ needs. Our efforts include providing training to designers and developing simplified/automatic analysis systems."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Electric Wire Service Life Prediction"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Keywords: simulation, metal fatigue, cable"
+},
+{
+"t": "p",
+"x": "Mobile phone hinges, automotive doors and robot arms incorporate electric wires and cables in their moving parts. We are working on the development of CAE technology for predicting the service life of such wires and cables until breakage due to twisting and bending."
+},
+{
+"t": "h",
+"l": 2,
+"x": "3D Structure Visualization"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Keywords: 3D, CT, FIB"
+},
+{
+"t": "p",
+"x": "Three-dimensional structure visualization has been developed to observe the internal structures and targeted areas of composite materials, parts, products. This technology is useful for improving product quality and developing solutions to problems."
+}
+]
+},
+"services": {
+"title": "Services",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Services"
+},
+{
+"t": "h",
+"l": 2,
+"x": "PROCESS ENGINEERING"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Machining studies"
+},
+{
+"t": "p",
+"x": "Detailed studies of the machining process to provide a solution to the technical, production, quality and economic requirements established by the client."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Specialised machining cycles"
+},
+{
+"t": "p",
+"x": "Design and development of individual cycles for specific machining operations or inspection."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Design of tools and fixtures"
+},
+{
+"t": "p",
+"x": "Design and manufacture of specialised tools and fixtures thanks to our experience in machining and close collaboration with the main suppliers."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Machining tests"
+},
+{
+"t": "p",
+"x": "Machining tests to customers requirements (times, precision, consumption, etc.) at both the pre-sale and the pre-acceptance phases as well as at the final acceptance of the machine."
+},
+{
+"t": "h",
+"l": 2,
+"x": "MAINTENANCE"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Preventive maintenance"
+},
+{
+"t": "p",
+"x": "We have collaboration agreements for regularly checking machine status and for maintenance and repair of malfunctions according to an agreed framework of areas to check."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Machine levelling check and geometric alignment"
+},
+{
+"t": "p",
+"x": "To ensure that our equipment produces high quality components we carry out a complete check of the geometry using laser interferometer, ballbar, etc. and in the event of faults the necessary adjustments and compensations are made."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Head and measuring unit maintenance"
+},
+{
+"t": "p",
+"x": "Repair, maintenance and remodelling of heads and proprietary measuring units, including temporary replacement: we have replacement heads to minimise machine downtime."
+},
+{
+"t": "h",
+"l": 2,
+"x": "ADVANCED TRAINING"
+},
+{
+"t": "p",
+"x": "The training we offer is specially geared towards operators to ensure efficient and correct use of the machine. Together with the operators we perform practical training on topics related to mechanics, fluids and electrics of the machine."
+},
+{
+"t": "h",
+"l": 2,
+"x": "ADVANCED TRAINING FOR MACHINE USERS"
+},
+{
+"t": "p",
+"x": "Our on-line technical support team immediately understands the service requirements of the customers, ensuring high availability of equipment and thus minimizing maintenance costs."
+},
+{
+"t": "h",
+"l": 2,
+"x": "DIAGNOSIS AND REMOTE SUPPORT"
+},
+{
+"t": "h",
+"l": 2,
+"x": "ONLINE SUPPORT"
+},
+{
+"t": "p",
+"x": "Custom training on work modes, programming, cycles and specific functions of the machine, compensation of drives, alarm messages, machine recovery instructions, instructions for preventive maintenance, etc."
+},
+{
+"t": "p",
+"x": "We offer advanced courses in:"
+},
+{
+"t": "ul",
+"items": [
+"operation and management",
+"CNC programming",
+"maintenance"
+]
+},
+{
+"t": "h",
+"l": 2,
+"x": "UPGRADING OF SOFTWARE-HARDWARE"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Hardware Update"
+},
+{
+"t": "p",
+"x": "Replacement of the original mechanical and electronic hardware of the machine to the state of the art equipment will bring in the advantages of the new equipment in terms of enhanced features, power and efficiency. CNC packages including drives and servo motors, operator panels, balancing units, absolute positioning systems, PCs, etc. as well as subassembly updates to the latest mechanical designs fall into this category."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Software Update"
+},
+{
+"t": "p",
+"x": "Update of custom machining and measuring software packages to the latest versions that include new features for machining options, customization, display, simulation and control options."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Update of Specific Machine Equipment"
+},
+{
+"t": "p",
+"x": "Replacement of measurement and handling equipment with latest generation versions for improving reliability, precision and consistency and including state of the art parts for avoiding obsolescence."
+},
+{
+"t": "h",
+"l": 2,
+"x": "DIGITAL SERVICES"
+},
+{
+"t": "h",
+"l": 2,
+"x": "ADVANCED SERVICES TAILORED TO THE NEEDS OF THE DIGITAL INDUSTRY"
+},
+{
+"t": "p",
+"x": "HMI – Human-machine interface– to improve the interrelationship man machine, through an environment that simplifies machine operation, includes support for programming and specialised machining cycles, facilitates the maintenance reducing down-times, and provides information on how to reduce power consumption."
+},
+{
+"t": "p",
+"x": "Data system, a set of services based on machine monitoring and Big Data to analyse the machining process and machine behaviour. You can use your tablet or mobile phone to check the status of the machine and, if necessary, optimise the process or anticipate possible failures."
+},
+{
+"t": "p",
+"x": "Intelligent components, devices integrated in the machine that, based on the information received from multiple sensors, act to improve the performance and precision of machines, optimise the process times, increase the lifespan of tools, etc."
+},
+{
+"t": "p",
+"x": "Technical Supports Forging & Machining Services Repair Services Installation & Commissioning Supply Chain Services"
+},
+{
+"t": "p",
+"x": "From the ground up, Teko provides solutions to engineering challenges faced in many industries including oil & gas, mechanical, environmental, geotechnical, chemical and many others. Teko has a complete staff of Engineers and Sale Technicians to design and builds complete systems per specified requirements and for any application cost effectively and efficiently. On both small and large projects, our experienced professionals work closely with our clients to achieve success, on time and on budget. We can produce multiple custom systems, such as (but not limited to):"
+},
+{
+"t": "p",
+"x": "Your custom machines"
+},
+{
+"t": "p",
+"x": "Components"
+},
+{
+"t": "p",
+"x": "Pumps"
+},
+{
+"t": "p",
+"x": "Compressors"
+},
+{
+"t": "p",
+"x": "Pressure test equipment"
+},
+{
+"t": "p",
+"x": "Design and Engineering"
+},
+{
+"t": "p",
+"x": "Teko offers a full range of design and engineering capabilities and services to support our customers’ needs for design-in components and custom-engineered solutions. We provide complete engineering support to ensure our quality products perform to the highest standards. Our global engineering team enables us to provide engineering and technical support from anywhere in the world. Our in-house knowledge of materials, RF, microwave, and power conversion expertise, coupled with our design and engineering capabilities make us an ideal vendor-of-choice for many applications."
+},
+{
+"t": "p",
+"x": "Why Machining for Steel Forgings? Machining is the process of removing excess material and achieving exact dimensions as per the requirements. The process of machining converts the steel forged part into a fully finished and ready-to assemble component. Here our machining service can be separated into two parts, one is Rough Machining, and the other is Precision Machining. Rough machining mainly means some simple machining works done by machining equipment’s like drilling machine, milling machine, CNC lathes, and some other small machining equipment’s. For more accurate tolerances, precision machining will be required by CNC, which will charge you high machining cost for the high equipment cost and labour cost. So, our in-house machining service includes turning, milling, roll threading, cut threading, grinding, and die manufacturing."
+},
+{
+"t": "p",
+"x": "Our Machining Service for Steel Forgings"
+},
+{
+"t": "p",
+"x": "Although our close die forging process can provide precision forgings for our customers, when it compares with steel casting, sometimes it is still only near net shape for its process limits. So, to provide our customers net shape or finished products, fly forge can supply value-added machining service after closed die forging. This will without doubt to help our customers to save time and do control quality better."
+},
+{
+"t": "p",
+"x": "Advantages of Machining for Steel forgings in Our Company"
+},
+{
+"t": "p",
+"x": "Equipped with all kinds of advanced machining equipment’s, such as CNC, milling machine, boring machine, drilling machine, etc. So, we can provide you finished products with different machining demands after forging."
+},
+{
+"t": "p",
+"x": "Mature machining technology. In our company, in addition to forging workshop, we have an individual machining workshop, which is operated by a strong engineer team. So, you will no need to source extra machining job once you cooperate with us."
+},
+{
+"t": "p",
+"x": "Machining cost & lead time can be saved. Our machining service is provided to offer our customers better service, so compare with some machining factories, our machining price will be quite competitive. Besides, the lead time can also be ensured if both forging and machining jobs are operated in the same company."
+},
+{
+"t": "p",
+"x": "Besides machining services, Teko Forge can supply other value-added services for steel forgings, such as in-house tooling, surface treatment, heat treatment etc"
+},
+{
+"t": "p",
+"x": "Teko Corporation has implemented a new policy regarding repairs. To have repairs received and evaluated in a timely manner we are asking you to complete our “Repair Return Form.” This will enable our technicians to better diagnose problems and repair your items more effectively. Make sure to include shipping information if the item is being sent via carrier. If items are customer drop off, please make sure the form is filled out prior to the drop off. With drop off items, please hand deliver the form to a Teko employee. Teko Corporation would like to thank you in advance for your cooperation."
+},
+{
+"t": "p",
+"x": "Our specialists support the customer in the installation and commissioning of the production equipment – whether a new installation or an expansion – locally all over the world. On request we will undertake transportation, insurance, and installation, including monitoring and documentation. We install machinery, control equipment and complete systems on schedule by way of complete turnkey systems. We help during commissioning and optimise the machines in terms of the product quality and productivity demand. On-site approval is part of our scope of services as is in-depth training for operating staff. Furthermore, we will support the customer in the validation and approval of its systems by the relevant authorities. Ensuring the best possible production start."
+},
+{
+"t": "p",
+"x": "Mechanical and electrical Commissioning"
+},
+{
+"t": "p",
+"x": "On request, we support the customer onsite in the mechanical and electrical commissioning. The mechanical part includes various process steps, amongst others the fitting of bowl, bowl insert and recirculation pipe. An essential task is the verification of the correct installation of the machine. The electrical commissioning includes the inspection of the cabinets, wiring and functionality of sensors and actuators. Furthermore, our service technicians make different settings for example for pressure transmitter and flow switches. This is followed by a test run of the machine, safety related function tests and communication tests as well as software and visualisation adaptions to requirements on site. Before the acceptance test and handover of the machine to the customer, our experts instruct the operating personnel."
+},
+{
+"t": "p",
+"x": "Worldwide Logistics Services:Through our world class logistics support network, Teko provides a total supply chain solution to meet or exceed our customers’ expectations. No requirement is too big or too small. Some of the logistics services we provide our customers include:"
+},
+{
+"t": "p",
+"x": "Same day shipments to domestic customers is provided when the stock order is received in our distribution centre as late as 6 p.m."
+},
+{
+"t": "p",
+"x": "24/5 “on call” support"
+},
+{
+"t": "p",
+"x": "Ship scheduling to meet JIT (Just-In-Time) or future planned need dates"
+},
+{
+"t": "p",
+"x": "Consolidated shipments to domestic and international locations"
+},
+{
+"t": "p",
+"x": "Special re-packaging"
+},
+{
+"t": "p",
+"x": "Freight carrier coordination"
+},
+{
+"t": "p",
+"x": "Consolidated order shipping"
+},
+{
+"t": "p",
+"x": "Special product testing or acting as the 3rd party logistics provider"
+},
+{
+"t": "p",
+"x": "To learn more about our worldwide logistics services, visit our website"
+}
+]
+},
+"about-us": {
+"title": "About Us",
+"blocks": [
+{
+"t": "p",
+"x": "ABOUT TEKO GLOBAL VISION GROUP"
+},
+{
+"t": "h",
+"l": 6,
+"x": "Your Gateway to Advanced Technology"
+},
+{
+"t": "p",
+"x": "Teko Global Vision Group has been at the forefront of engineering and technology solutions since 1998. We develop and supply high-tech products and tangible solutions for high-technology sectors with precise technical requirements. Over the past 25 years, we have earned a distinguished reputation in national and international markets as a trustworthy supplier, reliable manufacturer, and dependable distributor of precise components, high-tech equipment, and advanced machinery of industrial and military standards."
+},
+{
+"t": "p",
+"x": "For 25 years, Teko Global Vision Group has maintained a deep, uninterrupted presence across all of China’s key industrial provinces. Through our wholly-owned subsidiary, Tianjin Hanex Technology, we are not visitors but established partners with permanent offices, long-term relationships, and on-ground expertise. This foundation gives us direct access to Chinese manufacturers, raw materials, and technology partners."
+},
+{
+"t": "p",
+"x": "We are proud to be the official representative of multiple leading Chinese manufacturers in Pakistan’s Government, Power, and Medical sectors. This means our clients receive factory-direct, authorized products, genuine manufacturer warranties, and direct technical support from OEM engineers."
+},
+{
+"t": "p",
+"x": "OUR GROUP STRUCTURE"
+},
+{
+"t": "p",
+"x": "TEKO GROUP Integrated Engineering Excellence"
+},
+{
+"t": "p",
+"x": "Our integrated group structure includes Teko Global Vision (Pakistan), Tianjin Hanex Technology (China), Foshan H&T World (Hong Kong), and Tashkur Logistics (Pakistan), ensuring end-to-end control from sourcing to delivery."
+},
+{
+"t": "p",
+"x": "TEKO GLOBAL VISION (PK) Solutions"
+},
+{
+"t": "p",
+"x": "TIANJIN HANEX (CN) Solutions"
+},
+{
+"t": "p",
+"x": "FOSHAN H&T WORLD (HK) Solutions"
+},
+{
+"t": "p",
+"x": "TASHKUR LOGISTICS Transport"
+},
+{
+"t": "h",
+"l": 6,
+"x": "OUR FOOTPRINT"
+},
+{
+"t": "p",
+"x": "🇨🇳 25 YEARS DEEP IN CHINA"
+},
+{
+"t": "p",
+"x": "Permanent offices in Tianjin, with network across Beijing, Shanghai, Jiangsu, Hebei, and Henan."
+},
+{
+"t": "p",
+"x": "🌍 GLOBAL SOURCING"
+},
+{
+"t": "p",
+"x": "Europe: Germany, UK, Italy, Spain North America: USA"
+},
+{
+"t": "p",
+"x": "🇵🇰 PAKISTAN HEADQUARTERS"
+},
+{
+"t": "p",
+"x": "No. 9, NW1, RCCI Industrial Estate, Islamabad"
+},
+{
+"t": "h",
+"l": 6,
+"x": "CERTIFICATIONS & ACCREDITATIONS"
+},
+{
+"t": "p",
+"x": "[ISO 9001:2015] | [PEC Licensed] | [Security Cleared]"
+},
+{
+"t": "p",
+"x": "✓ ISO 9001:2015 – Certificate No. 16542-Q15-001"
+},
+{
+"t": "p",
+"x": "✓ PEC Licensed – License No. 46198"
+},
+{
+"t": "p",
+"x": "✓ SPD Security Cleared – All Strategic Organizations"
+},
+{
+"t": "p",
+"x": "✓ SECP Registered – No. 0075056"
+},
+{
+"t": "p",
+"x": "✓ NTN: 3685019-17 | STRN: 0300368501917"
+},
+{
+"t": "p",
+"x": "✓ Lahore Chamber of Commerce – No. 74167-C"
+},
+{
+"t": "p",
+"x": "✓ Taxpayer Registration – No. 3520260660283"
+},
+{
+"t": "h",
+"l": 6,
+"x": "OUR HISTORY"
+},
+{
+"t": "h",
+"l": 3,
+"x": "1998"
+},
+{
+"t": "p",
+"x": "Founded in Pakistan"
+},
+{
+"t": "h",
+"l": 3,
+"x": "2023"
+},
+{
+"t": "p",
+"x": "23 years in China"
+},
+{
+"t": "h",
+"l": 3,
+"x": "2024"
+},
+{
+"t": "p",
+"x": "Medical Division Launched."
+},
+{
+"t": "h",
+"l": 3,
+"x": "2026"
+},
+{
+"t": "p",
+"x": "Medical Division Launched."
+},
+{
+"t": "p",
+"x": "LEADERSHIP"
+},
+{
+"t": "p",
+"x": "Chief Executive Officer"
+},
+{
+"t": "p",
+"x": "\"We bridge continents and technologies to deliver"
+},
+{
+"t": "p",
+"x": "excellence to Pakistan's most critical sectors.\""
+},
+{
+"t": "h",
+"l": 6,
+"x": "Visit Teko"
+}
+]
+},
+"brachytherapy-systems": {
+"title": "HEALTHCARE & MEDICAL TECHNOLOGY",
+"blocks": [
+{
+"t": "p",
+"x": "HEALTHCARE & MEDICAL TECHNOLOGY"
+},
+{
+"t": "p",
+"x": "Sector Overview"
+},
+{
+"t": "p",
+"x": "Teko Global Vision Group delivers advanced energy infrastructure technology through our integrated sourcing network. We serve Pakistan's power generation, transmission, and distribution sectors with high-quality equipment and systems."
+},
+{
+"t": "p",
+"x": "A. Radiotherapy"
+},
+{
+"t": "p",
+"x": "Advanced radiotherapy equipment for cancer treatment."
+},
+{
+"t": "p",
+"x": "Product Category"
+},
+{
+"t": "p",
+"x": "Key Products"
+},
+{
+"t": "p",
+"x": "Applications"
+},
+{
+"t": "p",
+"x": "Linear Accelerators (LINACs)"
+},
+{
+"t": "p",
+"x": "High-energy medical linear accelerators for radiation therapy. Supports 3D-CRT, IMRT, IGRT, and VMAT techniques. Available in low-energy to high-energy configurations."
+},
+{
+"t": "p",
+"x": "External beam radiation therapy, cancer treatment, stereotactic radiosurgery"
+},
+{
+"t": "p",
+"x": "Brachytherapy Systems"
+},
+{
+"t": "p",
+"x": "High-dose rate (HDR) and low-dose rate (LDR) brachytherapy systems. Includes afterloaders, applicators, treatment planning software."
+},
+{
+"t": "p",
+"x": "Internal radiation therapy, gynecological cancers, prostate cancer, breast cancer"
+},
+{
+"t": "p",
+"x": "Treatment Planning Systems"
+},
+{
+"t": "p",
+"x": "Advanced software for radiation treatment planning. Includes 3D conformal planning, IMRT optimization, dose calculation algorithms."
+},
+{
+"t": "p",
+"x": "Treatment planning, dose optimization, quality assurance"
+},
+{
+"t": "p",
+"x": "B. Diagnostic Imaging"
+},
+{
+"t": "p",
+"x": "Advanced diagnostic imaging equipment."
+},
+{
+"t": "p",
+"x": "Product Category"
+},
+{
+"t": "p",
+"x": "Key Products"
+},
+{
+"t": "p",
+"x": "Applications"
+},
+{
+"t": "p",
+"x": "MRI Machines"
+},
+{
+"t": "p",
+"x": "1.5T and 3.0T systems, wide-bore options, helium-free MRI (revolutionary technology – lower operational costs)"
+},
+{
+"t": "p",
+"x": "Diagnostic imaging, neurological imaging, musculoskeletal imaging, cardiac imaging"
+},
+{
+"t": "p",
+"x": "CT Scanners"
+},
+{
+"t": "p",
+"x": "16-slice to 256-slice configurations, 128-slice for advanced cardiac and neuro imaging, low-dose protocols"
+},
+{
+"t": "p",
+"x": "Diagnostic imaging, trauma imaging, oncology imaging, cardiac imaging"
+},
+{
+"t": "p",
+"x": "PET-CT Scanners"
+},
+{
+"t": "p",
+"x": "Hybrid PET-CT systems combining functional and anatomical imaging"
+},
+{
+"t": "p",
+"x": "Oncology imaging, cardiology, neurology, treatment monitoring"
+},
+{
+"t": "p",
+"x": "SPECT-CT Scanners"
+},
+{
+"t": "p",
+"x": "Hybrid SPECT-CT systems for cancer medicine imaging"
+},
+{
+"t": "p",
+"x": "Cancer medicine imaging, oncology, cardiology, neurology"
+},
+{
+"t": "p",
+"x": "Ultrasound Machines"
+},
+{
+"t": "p",
+"x": "General imaging ultrasound, cardiac ultrasound, OB/GYN ultrasound, vascular ultrasound, portable systems"
+},
+{
+"t": "p",
+"x": "Diagnostic imaging, emergency medicine, obstetrics, cardiology"
+},
+{
+"t": "p",
+"x": "Mammography Systems"
+},
+{
+"t": "p",
+"x": "Digital mammography, 3D tomosynthesis, digital breast tomosynthesis"
+},
+{
+"t": "p",
+"x": "Breast cancer screening, diagnostic imaging, biopsy guidance"
+},
+{
+"t": "p",
+"x": "C. Cancer Medicine"
+},
+{
+"t": "p",
+"x": "Complete cancer medicine solutions including radiopharmaceuticals and production equipment."
+},
+{
+"t": "p",
+"x": "Product Category"
+},
+{
+"t": "p",
+"x": "Key Products"
+},
+{
+"t": "p",
+"x": "Applications"
+},
+{
+"t": "p",
+"x": "Cyclotrons"
+},
+{
+"t": "p",
+"x": "Particle accelerators for on-site production of PET isotopes"
+},
+{
+"t": "p",
+"x": "PET isotope production, radiopharmaceutical production, cancer medicine research"
+},
+{
+"t": "p",
+"x": "Gamma Cameras"
+},
+{
+"t": "p",
+"x": "Cancer medicine imaging systems for SPECT and planar imaging"
+},
+{
+"t": "p",
+"x": "Medicine imaging, oncology, cardiology, neurology"
+},
+{
+"t": "p",
+"x": "Radiopharmaceuticals"
+},
+{
+"t": "p",
+"x": "Diagnostic radiopharmaceuticals: FDG, PSMA, DOTATATE. Therapeutic radiopharmaceuticals: Lu-177, I-131"
+},
+{
+"t": "p",
+"x": "Cancer diagnosis, cancer therapy, medicine treatment"
+},
+{
+"t": "p",
+"x": "Radiopharmaceutical Production Equipment"
+},
+{
+"t": "p",
+"x": "Gallium-68 generators, radiopharmaceutical synthesis modules, dispensing systems, quality control systems"
+},
+{
+"t": "p",
+"x": "On-site radiopharmaceutical production, quality control, clinical supply"
+},
+{
+"t": "p",
+"x": "D. Hospital Equipment"
+},
+{
+"t": "p",
+"x": "Complete hospital furniture and equipment solutions"
+},
+{
+"t": "p",
+"x": "Product Category"
+},
+{
+"t": "p",
+"x": "Key Products"
+},
+{
+"t": "p",
+"x": "Applications"
+},
+{
+"t": "p",
+"x": "Hospital Beds"
+},
+{
+"t": "p",
+"x": "ICU beds (electric, with CPR function), general ward beds, maternity beds, pediatric beds, bariatric beds"
+},
+{
+"t": "p",
+"x": "Intensive care, general wards, maternity, pediatrics"
+},
+{
+"t": "p",
+"x": "ICU Equipment"
+},
+{
+"t": "p",
+"x": "Patient monitors, ventilators, infusion pumps, syringe pumps, defibrillators"
+},
+{
+"t": "p",
+"x": "Intensive care, critical care, emergency medicine"
+},
+{
+"t": "p",
+"x": "Surgical Equipment"
+},
+{
+"t": "p",
+"x": "Operating tables, surgical lights, electrosurgical units, anesthesia machines, surgical booms and pendants"
+},
+{
+"t": "p",
+"x": "Operating theaters, surgical departments"
+},
+{
+"t": "p",
+"x": "Laboratory Equipment"
+},
+{
+"t": "p",
+"x": "Blood analyzers, centrifuges, microscopes, pathology equipment, laboratory benches"
+},
+{
+"t": "p",
+"x": "Clinical laboratories, pathology, research"
+},
+{
+"t": "p",
+"x": "Sterilization Equipment"
+},
+{
+"t": "p",
+"x": "Autoclaves, washer-disinfectors, ethylene oxide sterilizers, plasma sterilizers"
+},
+{
+"t": "p",
+"x": "CSSD, infection control, surgical instrument sterilization"
+},
+{
+"t": "p",
+"x": "E. Medical Principals & Partners"
+},
+{
+"t": "p",
+"x": "Principal"
+},
+{
+"t": "p",
+"x": "Specialization"
+},
+{
+"t": "p",
+"x": "Products"
+},
+{
+"t": "p",
+"x": "Shinva Medical"
+},
+{
+"t": "p",
+"x": "Infection Control & Sterilization"
+},
+{
+"t": "p",
+"x": "Autoclaves, sterilizers, washer-disinfectors, CSSD turnkey solutions"
+},
+{
+"t": "p",
+"x": "CNNC Stable Isotopes"
+},
+{
+"t": "p",
+"x": "Cancer Medicine"
+},
+{
+"t": "p",
+"x": "Radiopharmaceuticals, stable isotopes, cyclotrons, production equipment"
+},
+{
+"t": "p",
+"x": "Beijing Wandong Medical (WDM)"
+},
+{
+"t": "p",
+"x": "Medical Imaging"
+},
+{
+"t": "p",
+"x": "MRI, CT, DR, mammography, ultrasound, mobile X-ray"
+}
+]
+},
+"oilfield-products": {
+"title": "Oilfield Products",
+"blocks": [
+{
+"t": "h",
+"l": 1,
+"x": "Oilfield Products"
+},
+{
+"t": "h",
+"l": 4,
+"x": "Custom High Pressure Oil Equipment"
+},
+{
+"t": "p",
+"x": "Teko Global is your trusted partner for custom-designed equipment solutions in the oilfield industry. With our expertise in designing and manufacturing high-quality equipment, we can provide customized solutions to meet the unique requirements of your oilfield operations. Our experienced team works closely with you to understand your specific needs and provides tailored solutions that deliver reliable performance, safety, and efficiency."
+},
+{
+"t": "p",
+"x": "Our Custom Oilfield Products"
+},
+{
+"t": "ul",
+"items": [
+"Umbilical Spooling Skids",
+"Grease Injection Skids",
+"ESD Safety Shutdown Systems",
+"4-well Modular Hydraulic Power Unit"
+]
+},
+{
+"t": "p",
+"x": "Start a Project"
+},
+{
+"t": "h",
+"l": 5,
+"x": "Looking For Oilfield Products or Service?"
+},
+{
+"t": "p",
+"x": "Teko Corporation specializes in the design, development and manufacture of high pressure pumps and gas systems. Our expertise in design and engineering enables us to create specialized systems that are tailored to meet the unique needs of your application."
+},
+{
+"t": "p",
+"x": "Contact Us to Get Started"
+}
+]
+},
+"cryogenic-vacuum-systems": {
+"title": "Cryogenic Vacuum Systems",
+"blocks": [
+{
+"t": "h",
+"l": 3,
+"x": "Cryogenic Vacuum Systems"
+},
+{
+"t": "p",
+"x": "Relying on years of accumulated low-temperature condensation, low-temperature adsorption, low-temperature solidification technology and rich engineering experience, Teko can provide users with customised helium recovery, purification, and liquefaction systems to realise helium recycling and reuse, greatly saving operating costs."
+},
+{
+"t": "p",
+"x": "Pollution Management System"
+},
+{
+"t": "p",
+"x": "Helium Leak Detection System"
+},
+{
+"t": "p",
+"x": "Helium Recovery Unit"
+},
+{
+"t": "p",
+"x": "Multi-Stage Vacuum Process"
+},
+{
+"t": "p",
+"x": "Calibration System"
+},
+{
+"t": "p",
+"x": "Helium Recovery, Purification, Liquefaction System Hydrogen isotope cryogenic distillation separation system cryostat Cryogenic Distribution Valve Box superconducting magnet Superconducting Cable Refrigeration System Cryostat-Accelerator Radioactive noble gas sampling system Other cryogenic vacuum experimental system. Teko is a distributor of Vacree."
+}
+]
+},
+"optical-communications-laboratory": {
+"title": "Optical Communications Laboratory",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Optical Communications Laboratory"
+},
+{
+"t": "h",
+"l": 2,
+"x": "OVERVIEW"
+},
+{
+"t": "p",
+"x": "To contribute to the development of a connected society, we are pushing ahead with continuous innovation in optical fiber technologies fundamental to broadband communication networks and their expansion into data centers and households. We are also working on the application of optical technologies to new fields."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Optical Fiber"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Pure silica core optical fiber with world record low transmission loss"
+},
+{
+"t": "p",
+"x": "Since the early 1970s, we have developed a vapor-phase axial deposition (VAD) method, a Japanese original technology, to produce optical fibers efficiently. Based on this technology, we have been making innovations in advanced optical fibers and related technologies."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Next Generation Optical Fibers/ Connection Technology"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Innovative multi-core optical fibers and connection technology"
+},
+{
+"t": "p",
+"x": "We are conducting R&D in innovative multi-core optical fibers (MCF) and related connection technology that overcomes the limitations of conventional standard single-core fiber and paves the way for petabit optical transmission."
+},
+{
+"t": "h",
+"l": 2,
+"x": "High-Capacity Interconnection Technologies"
+},
+{
+"t": "h",
+"l": 2,
+"x": "High-capacity interconnection technologies for data centers"
+},
+{
+"t": "p",
+"x": "We are developing high-capacity interconnections using our metal and optical cable technologies for rapidly expanding data centers, where high speed as well as low power consumption are required."
+},
+{
+"t": "p",
+"x": "We are also working on the development of new high speed cables for appliances."
+}
+]
+},
+"information-network-rd-center": {
+"title": "Information Network R&D Center",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Information Network R&D Center"
+},
+{
+"t": "h",
+"l": 3,
+"x": "OVERVIEW"
+},
+{
+"t": "p",
+"x": "We conduct R&D in optical and wireless network systems which support high-speed low-latency and high-reliability communications , as well as millimeter-wave radars for infrastructures employing our wireless technology. In the field of mobility systems, we develop traffic signal control using probe vehicle information, and vehicle routing and scheduling systems for MaaS (Mobility as a Service)."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Optical Network System"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Optical network system – for high-speed, low-latency and high-reliabliity"
+},
+{
+"t": "p",
+"x": "Broadband demand is growing from year to year with the emergence of new information services such as IoT, 5G wireless and autonomous driving. To support such social needs, we are conducting R&D encompassing 10G-EPON systems and their optical components that enable FTTH (fiber to the home) services and provide communication 10 times faster than current services, as well as Ethernet access devices that make possible low-delay and high-reliability services."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Wireless System"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Wireless network system – for high-speed, low-latency and high-reliabliity Millimeter-wave radars for infrastructures"
+},
+{
+"t": "p",
+"x": "Fifth-generation mobile communications systems (5G), which began servicing in 2020, are characterized by ultra-high speed, ultra-low delay/high reliability, and are expected to be a comprehensive ICT infrastructure in the IoT community."
+},
+{
+"t": "p",
+"x": "We develop 5G terminal equipment for industrial use such as plant IoT."
+},
+{
+"t": "p",
+"x": "High-performance sensors for infrastructure are indispensable for realizing automated driving, which is rapidly becoming commercially viable."
+},
+{
+"t": "p",
+"x": "By applying our millimeter-wave radar technology to infrastructure sensor applications, we are developing an infrastructure millimeter-wave radar that accurately detects vehicle position and speed."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Mobility System"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Advanced generation traffic management system using probe data, vehicle routing and scheduling system for MaaS and application management system for connected vehicles"
+},
+{
+"t": "p",
+"x": "To realize a safe, secure and eco-friendly society, we are tackling the developing advanced traffic management systems, vehicle routing and scheduling systems for mobility as a service (MaaS), and application management systems, by in-vehicle applications and cloud cooperation, for connected vehicles."
+},
+{
+"t": "p",
+"x": "Using AI for the processing of probe data such as vehicle position and speed, we are developing advanced signal control systems. Furthermore, we are working on the development of vehicle routing and scheduling systems for MaaS leveraging our expertise in real-time vehicle management and delivery planning. To improve the routes and schedules of vehicles, we are researching and developing systems predicting the demands for vehicles and analyzing the difference between plans and actuals."
+},
+{
+"t": "p",
+"x": "Moreover, we research and develop application management systems that have the function of detecting security incidents and the function of preventing security incidents in advance."
+}
+]
+},
+"flow-pressure-and-level-measurement": {
+"title": "FLOW, PRESSURE AND LEVEL MEASUREMENT",
+"blocks": [
+{
+"t": "h",
+"l": 1,
+"x": "FLOW, PRESSURE AND LEVEL MEASUREMENT"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Flow sensors"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Flow transmitters"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Flow switches"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Flow meters"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Positive displacement counters"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Flow meter accessories"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Pressure sensors"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Pressure transducers"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Pressure transmitters"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Pressure switches"
+}
+]
+},
+"supply-chain-services": {
+"title": "Supply Chain Services",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Supply Chain Services"
+},
+{
+"t": "p",
+"x": "Worldwide Logistics Services"
+},
+{
+"t": "p",
+"x": "Through our world class logistics support network, Teko provides a total supply chain solution to meet or exceed our customers’ expectations. No requirement is too big or too small. Some of the logistics services we provide our customers include:"
+},
+{
+"t": "p",
+"x": "Same day shipments to domestic customers is provided when the stock order is received in our distribution centre as late as 6 p.m."
+},
+{
+"t": "p",
+"x": "24/5 “on call” support"
+},
+{
+"t": "p",
+"x": "Ship scheduling to meet JIT (Just-In-Time) or future planned need dates"
+},
+{
+"t": "p",
+"x": "Consolidated shipments to domestic and international locations"
+},
+{
+"t": "p",
+"x": "Special re-packaging"
+},
+{
+"t": "p",
+"x": "Freight carrier coordination"
+},
+{
+"t": "p",
+"x": "Consolidated order shipping"
+},
+{
+"t": "p",
+"x": "Special product testing or acting as the 3rd party logistics provider"
+},
+{
+"t": "p",
+"x": "To learn more about our worldwide logistics services, visit our website www.tekologistics.com"
+}
+]
+},
+"air-amplifier-systems": {
+"title": "Air Amplifier Systems",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Air Amplifier Systems"
+},
+{
+"t": "h",
+"l": 6,
+"x": "Custom Air Amplifier Systems"
+},
+{
+"t": "p",
+"x": "Teko Air Amplifier Systems are non-lube, air pressure amplifiers that operate using compressed air. They come in a variety of flows and pressures, allowing you to boost your existing shop air. These systems automatically increase your existing air pressure up to a maximum of 600 psi. Teko offers a range of tank sizes from 1 to 200 gallons, all with ASME certification as standard and other certifications available upon request. With a safety relief valve, drain valve, and pressure gauge included, you can rely on these systems for their safety and performance. Plus, they’re completely automatic and require no electrical hookups."
+},
+{
+"t": "p",
+"x": "Start a Project"
+},
+{
+"t": "h",
+"l": 5,
+"x": "Looking For Pressure Equipment or Service?"
+},
+{
+"t": "p",
+"x": "Teko Corporation specializes in the design, development and manufacture of high pressure pumps and gas systems. Our expertise in design and engineering enables us to create specialized systems that are tailored to meet the unique needs of your application."
+},
+{
+"t": "p",
+"x": "Contact Us to Get Started"
+}
+]
+},
+"power-systems-rd-center": {
+"title": "Power Systems R&D Center",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Power Systems R&D Center"
+},
+{
+"t": "h",
+"l": 2,
+"x": "OVERVIEW"
+},
+{
+"t": "p",
+"x": "We are developing new technologies and products in response to technological innovations in the electric power infrastructure sector, such as widespread use of renewable energy and sophisticated power infrastructure by using infocommunications technologies. More specifically, we are conducting R&D in elemental technologies to create products, equipment and systems that are essential for smart grids, i.e. future power networks.."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Redox Flow Battery"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Toward stable operation of renewable energy"
+},
+{
+"t": "p",
+"x": "In power systems using renewable energy generation, secondary batteries play a critical role in power storage and discharge in response to fluctuations in generated power. Redox flow batteries are suitable for irregular, highly fluctuating charge-discharge operation, and enable accurate monitoring and control of stored power. Therefore, they show promise as the most suitable batteries for smart grids designed for efficient use of renewables such as solar and wind. Based on our previous commercial experience, we are pushing ahead with development aiming to put the batteries into full-fledged use."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Power Control System"
+},
+{
+"t": "h",
+"l": 4,
+"x": "Energy storage system for residential and industrial use"
+},
+{
+"t": "p",
+"x": "Power control systems are used for grid-connected/isolated operation of renewables including solar power as well as secondary batteries in optimum conditions. We are developing advanced power control systems employing power electronics technology. Using power control systems with solar panels and secondary batteries, we also conduct development of distributed power systems for household and industrial use."
+},
+{
+"t": "h",
+"l": 2,
+"x": "High Temperature Thin Film Superconducting Tape"
+},
+{
+"t": "h",
+"l": 2,
+"x": "High current density and low cost using an original clad-type metal tape substrate"
+},
+{
+"t": "p",
+"x": "Our high temperature superconducting tape can carry superconducting current more than 200A with very small dimensions of 4mm in width by 0.13mm in thickness. An originally developed clad-type stainless base metal tape substrate enables low cost, low magnetism and high texturing of thin film superconductor. We anticipate it widespread adoption in cables, electromagnets, nuclear magnetic resonance (NMR) devices, magnetic resonance imaging (MRI) devices and others."
+}
+]
+},
+"installation-commissioning": {
+"title": "Installation & Commissioning",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Installation & Commissioning"
+},
+{
+"t": "p",
+"x": "Our specialists support the customer in the installation and commissioning of the production equipment – whether a new installation or an expansion – locally all over the world. On request we will undertake transportation, insurance, and installation, including monitoring and documentation. We install machinery, control equipment and complete systems on schedule by way of complete turnkey systems. We help during commissioning and optimize the machines in terms of the product quality and productivity demand. On-site approval is part of our scope of services as is in-depth training for operating staff. Furthermore, we will support the customer in the validation and approval of its systems by the relevant authorities. Ensuring the best possible production start."
+},
+{
+"t": "p",
+"x": "Mechanical and electrical Commissioning"
+},
+{
+"t": "p",
+"x": "On request, we support the customer onsite in the mechanical and electrical commissioning. The mechanical part includes various process steps, amongst others the fitting of bowl, bowl insert and recirculation pipe. An essential task is the verification of the correct installation of the machine. The electrical commissioning includes the inspection of the cabinets, wiring and functionality of sensors and actuators. Furthermore, our service technicians make different settings for example for pressure transmitter and flow switches. This is followed by a test run of the machine, safety related function tests and communication tests as well as software and visualisation adaptions to requirements on site. Before the acceptance test and handover of the machine to the customer, our experts instruct the operating personnel."
+}
+]
+},
+"manufacturing-facilities": {
+"title": "Manufacturing Facilities",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Manufacturing Facilities"
+},
+{
+"t": "p",
+"x": "The Company has its own manufacturing facilities in Islamabad Pakistan which has ultra-modern infrastructure and equipped with state-of-the-art machinery to Fabricate world-class customised products at competitive cost. These facilities are near to OEM Customers which ensures logistics cost savings and just-in-time delivery. Our manufacturing facilities are ISO Certified. Supply of quality products at competitive cost and meeting stringent timelines have always been our hallmark. Customer engagement is as old as our history and our track record of scaling up capacities in always line with our customers’ growth plans. These manufacturing facilities are equipped with world class latest machinery and precision tools which synergies our productivity, cost efficiency and quality. At Teko, we aspire to lead the “Make in Pakistan” drive from the front in all our business segments. The same aspiration shall sustain our quest for the best in manufacturing. The factory situated on Company’s land and strategically located near to the OEMs. Provision is viable to enhance the capacity for additional future customers and supply. This gives us the ample scope for further expansion and scaling-up the business keeping in view the growth prospects. We are now developing new technologies and products in response to technological innovations in the power infrastructure sector, such as widespread use of renewable energy and info-communications technologies. More specifically, we are conducting R&D in elemental technologies to create products, equipment and systems that are essential for power networks."
+}
+]
+},
+"cables-connectors-enclosures": {
+"title": "Strategic & Government Solutions",
+"blocks": [
+{
+"t": "p",
+"x": "STRATEGIC & GOVERNMENT SOLUTIONS"
+},
+{
+"t": "p",
+"x": "Sector Overview"
+},
+{
+"t": "p",
+"x": "Teko Global Vision Group provides precision engineering and global sourcing solutions for Pakistan's strategic and government sectors. With 25 years of deep presence in China and official representative status for leading manufacturers, we deliver high-quality components, systems, and technology to government organizations and strategic institutions."
+},
+{
+"t": "p",
+"x": "A. Land Systems"
+},
+{
+"t": "p",
+"x": "Teko supplies precision-manufactured components and systems for land-based platforms, tactical vehicles, and support systems. All products meet rigorous international quality standards."
+},
+{
+"t": "p",
+"x": "Product Category"
+},
+{
+"t": "p",
+"x": "Key Products"
+},
+{
+"t": "p",
+"x": "Applications"
+},
+{
+"t": "p",
+"x": "Vehicle Components"
+},
+{
+"t": "p",
+"x": "Chassis components, driveline parts, suspension systems, armoured panels, heavy-duty crankshafts, steering knuckles, ballistic steel solutions"
+},
+{
+"t": "p",
+"x": "Tactical vehicles, heavy-duty platforms, specialised transport"
+},
+{
+"t": "p",
+"x": "Tactical Systems"
+},
+{
+"t": "p",
+"x": "Command and control solutions, situational awareness systems, decision-making support platforms"
+},
+{
+"t": "p",
+"x": "Field operations, coordination systems, strategic planning"
+},
+{
+"t": "p",
+"x": "Precision Parts"
+},
+{
+"t": "p",
+"x": "Barrel assemblies, breech mechanisms, firing control systems, recoil mechanisms"
+},
+{
+"t": "p",
+"x": "Precision equipment, specialised systems, manufacturing support"
+},
+{
+"t": "p",
+"x": "B. Surveillance & Detection"
+},
+{
+"t": "p",
+"x": "Advanced surveillance and detection systems for government and strategic applications."
+},
+{
+"t": "p",
+"x": "Product Category"
+},
+{
+"t": "p",
+"x": "Key Products"
+},
+{
+"t": "p",
+"x": "Applications"
+},
+{
+"t": "p",
+"x": "Radar Systems"
+},
+{
+"t": "p",
+"x": "Ground-based surveillance radars, naval radars, airborne radars, transmitters, receivers, antennas, signal processing units"
+},
+{
+"t": "p",
+"x": "Border surveillance, coastal monitoring, airspace management"
+},
+{
+"t": "p",
+"x": "Thermal Imaging"
+},
+{
+"t": "p",
+"x": "High-resolution thermal cameras, thermal sights, vehicle-mounted thermal systems, handheld thermal imagers"
+},
+{
+"t": "p",
+"x": "Surveillance operations, target acquisition, reconnaissance"
+},
+{
+"t": "p",
+"x": "Night Vision"
+},
+{
+"t": "p",
+"x": "Generation 3+ night vision devices, weapon sights, vehicle night vision systems, surveillance scopes"
+},
+{
+"t": "p",
+"x": "Night operations, covert surveillance, security operations"
+},
+{
+"t": "p",
+"x": "C. Communication Systems"
+},
+{
+"t": "p",
+"x": "Secure and reliable communication solutions for government and strategic applications."
+},
+{
+"t": "p",
+"x": "Product Category"
+},
+{
+"t": "p",
+"x": "Key Products"
+},
+{
+"t": "p",
+"x": "Applications"
+},
+{
+"t": "p",
+"x": "Secure Communication Systems"
+},
+{
+"t": "p",
+"x": "Manpack radios, vehicular communication systems, base station equipment, tactical satellite terminals"
+},
+{
+"t": "p",
+"x": "Tactical communication, command and control, secure data transmission"
+},
+{
+"t": "p",
+"x": "C4I Systems"
+},
+{
+"t": "p",
+"x": "Command and control systems, real-time situational awareness platforms, joint operations coordination systems"
+},
+{
+"t": "p",
+"x": "Operational command, situational awareness, joint force coordination"
+},
+{
+"t": "p",
+"x": "Encryption Technology"
+},
+{
+"t": "p",
+"x": "Frequency hopping systems, anti-jamming equipment, encryption modules, secure data links"
+},
+{
+"t": "p",
+"x": "Secure voice and data transmission, anti-eavesdropping, electronic protection"
+},
+{
+"t": "p",
+"x": "D. Aerospace & Avionics"
+},
+{
+"t": "p",
+"x": "High-reliability components and systems for aerospace platforms and UAVs."
+},
+{
+"t": "p",
+"x": "Product Category"
+},
+{
+"t": "p",
+"x": "Key Products"
+},
+{
+"t": "p",
+"x": "Applications"
+},
+{
+"t": "p",
+"x": "Avionics Modules"
+},
+{
+"t": "p",
+"x": "Navigation systems, flight control computers, communication modules, display systems, mission computers"
+},
+{
+"t": "p",
+"x": "Aircraft platforms, UAVs, aerospace systems"
+},
+{
+"t": "p",
+"x": "Ground Support Equipment"
+},
+{
+"t": "p",
+"x": "Test equipment, diagnostic tools, maintenance systems, ground power units"
+},
+{
+"t": "p",
+"x": "Aircraft maintenance, system testing, ground operations"
+},
+{
+"t": "p",
+"x": "UAV Components"
+},
+{
+"t": "p",
+"x": "Airframes, propulsion systems, payload integration systems, autopilot systems, communication links"
+},
+{
+"t": "p",
+"x": "Unmanned aerial vehicles, reconnaissance drones"
+}
+]
+},
+"process-industry": {
+"title": "PROCESS INDUSTRY",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Process Industry"
+},
+{
+"t": "p",
+"x": "Teko supplies machines, process equipment and production lines for various industries: steel, aerospace and special machining, aluminium, the automotive and manufacturing industries, cement, energy, logistics and glass. Based on a portfolio of proprietary technologies, Teko products and solutions anticipate the needs of industrial companies in terms of profitability, performance, quality, safety, and environmental protection. To optimise synergies and propose a more legible offer of its organisation and services, the Group is organised around three Major Activities – High Precision Machines, Process Technologies, and Smart Automation Solutions."
+}
+]
+},
+"r-d-center": {
+"title": "R & D Center",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Research & Development Center"
+},
+{
+"t": "p",
+"x": "Teko R&D Centre support ongoing operations, product renewal and drive innovations to create future business opportunities. The experience and competence of the organization ensure its excellence in key areas. Teko R&D Centre coordinates the Group’s external research and development partnerships. Teko is taking part in several collaboration projects that strengthen and complement our own expertise and resources. We work together with bilateral and multi-stakeholder projects with partners from businesses, institutes, and higher education in Pakistan and abroad. These projects may be fully financed by Teko or jointly with local, regional, national and internationals financing organization. One prerequisite for Teko to take part in external projects is that these must have a distinct link to Teko’s strategies and priorities. The Teko R&D Centre works continuously to ensure that externally generated results are used in internal projects and to add up products, quality, and business value. We have a well-established procedure to evaluate and priorities the submitted joint venture projects/proposals from our potential partners. We strive to achieve a balanced external project portfolio comprising both long-term, knowledge-building and product-centric activities. The world is changing at a rapid pace, so are the requirements of our customers. Our quest to provide the best possible solutions to their needs is backed by our Research and Development (R&D) prowess."
+}
+]
+},
+"pressure-vessels": {
+"title": "Pressure Vessels",
+"blocks": [
+{
+"t": "h",
+"l": 1,
+"x": "Pressure Vessels"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Custom Pressure Vessel Equipment"
+},
+{
+"t": "p",
+"x": "Teko manufactures sample bottles, reaction chambers, custom pressure vessels, and down-hole simulation chambers. A variety of closure options are available including easy access split-clamp closure (top picture), breach-lock type, threaded collars, and bolted closures. Teko also has full capabilities to integrate those pressure vessels with pump systems, temperature control systems, data logging, and PLC or PC controls."
+},
+{
+"t": "p",
+"x": "Custom pressure vessel can be designed for your application for pressures up to 30,000 psi, temperatures to 800 degrees F, and volumes from a few cc’s to 100 gallons. Readily available materials range from carbon steels to stainless steels. Teko also works extensively with materials for more demanding applications such as Nitronic 50, Titanium, Inconel and Hastelloy. Trust Teko to deliver the quality and expertise you need for your pressure vessel needs."
+},
+{
+"t": "h",
+"l": 5,
+"x": "Looking For Pressure Equipment or Service?"
+},
+{
+"t": "p",
+"x": "Teko specializes in the design, development and manufacture of high pressure pumps and gas systems. Our expertise in design and engineering enables us to create specialized systems that are tailored to meet the unique needs of your application."
+},
+{
+"t": "p",
+"x": "Contact Us to Get Started"
+}
+]
+},
+"electrical-measurement": {
+"title": "ELECTRICAL MEASUREMENT",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "ELECTRICAL MEASUREMENT"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Multimeters"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Voltmeters"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Ammeters"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Power meters"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Power analyzers"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Electric energy meters"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Ohmmeters"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Capacitance meters"
+},
+{
+"t": "h",
+"l": 3,
+"x": "LCR meters"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Hipot meters"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Current sensors"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Gaussmeters"
+}
+]
+},
+"pharmaceutical": {
+"title": "PHARMACEUTICAL",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Pharmaceutical Industry"
+},
+{
+"t": "p",
+"x": "Looking for a single source for the fluid handling, laboratory, and test and measurement products your applications require? We offer the international brands of peristaltic pumps – the contamination-free pumping technology favoured by regulated industries. Our Bio Connect and Custom Cut Tubing services are ready to provide you with custom gamma-irradiated single-use tubing assemblies and tubing cut to the lengths and quantities you need. In addition to the products we offer, our representatives are familiar with the challenges you face and the services you require"
+},
+{
+"t": "p",
+"x": "Our broad range of pumps and fluid system components for laboratory, analytical, and industrial process applications include peristaltic pumps, positive displacement pumps, metering pumps, centrifugal pumps, and more. And we don’t stop with the pump, we also offer the tubing, fittings, filters, regulators, flowmeters, and gauges to complete your fluid handling system."
+},
+{
+"t": "p",
+"x": "Tubing is a crucial component of a fully functioning fluid handling system. We offer one of the most extensive ranges of flexible tubing, rigid tubing, pump tubing, and hose anywhere! Whether for use with specific regulatory standards, basic or harsh chemicals, sensitive biological reactions, higher pressures or temperatures, or simple fluid transfers, we carry the lab tubing and industrial tubing to meet your needs."
+},
+{
+"t": "p",
+"x": "Sanitary fittings and clamps maintain sanitary conditions in your processes. We offer a large selection ideal for industries with strict standards such as food and pharmaceutical. Most of our sanitary fittings and sanitary clamps meet FDA and USDA requirements and 3A Sanitary Standards."
+},
+{
+"t": "p",
+"x": "Get all the lab-ware you need for your professional or academic laboratories from us. We offer the consumables you use in the lab every day, in a wide range of sizes and materials including glass, plastic, ceramic, and stainless steel. Most lab-ware is offered in both small packs and larger cases so you can order what works best for your lab. Stock up on lab consumables and save up to 20%."
+}
+]
+},
+"transmission-devices-laboratory": {
+"title": "Transmission Devices Laboratory",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Transmission Devices Laboratory"
+},
+{
+"t": "h",
+"l": 2,
+"x": "OVERVIEW"
+},
+{
+"t": "p",
+"x": "Our unique technology encompasses semiconductor crystal growth, epitaxy, processing, high-precision assembly of optical and electronic devices, and optical transceiver design. Using the complete spectrum of technology we possess, we are developing advanced compound semiconductor materials and related products for two major communications markets, that is, optics and wireless. We also aim to enter the non-communications market employing our cultivated elemental technologies."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Compound Semiconductors and their Applications"
+},
+{
+"t": "p",
+"x": "We are a pioneer in compound semiconductors, which are applied to various products where silicon cannot be used. We have commercialized a wide array of materials, and are now developing a crystal growth process with higher quality and a larger diameter as well as new materials for cutting-edge electronic devices."
+},
+{
+"t": "p",
+"x": "* Blu-ray is a trademark or registered trademark of Blu-ray Disc Association."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Optical Device"
+},
+{
+"t": "p",
+"x": "We are developing semiconductor devices for optical-electrical signal conversion in optical communications systems."
+},
+{
+"t": "p",
+"x": "In trunk lines, digital coherent technology is used to realize 10 Tbit/s-class ultra-high capacity transmission. As key components, we are developing high-power tunable narrow-linewidth light sources, multi-level modulators, and coherent receivers employing our compound semiconductor technologies."
+},
+{
+"t": "p",
+"x": "For client networks and data centers, we are developing optical subassemblies (OSA) and higher data rate optical transceivers. To cope with the rapid growth of optical network capacity, we are tackling miniaturizing and energy-saving technologies as well as higher transmission speed."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Ultracompact RGB Laser Module"
+},
+{
+"t": "p",
+"x": "We are developing ultracompact RGB laser modules combining our visible laser diode technologies as well as precision assembling processes for transmission devices. Semiconductor light sources of the three primary colors: red, green and blue, are integrated with optical components and thermoelectric coolers which enable effective temperature control and stable laser oscillation. We have achieved clear projected images using our laser alignment technique for the three primary colors."
+},
+{
+"t": "p",
+"x": "Wide application to head-up displays, projectors, pointers, illuminators, and other industrial equipment is promising."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Wireless Device"
+},
+{
+"t": "p",
+"x": "We developed gallium arsenide (GaAs) HEMTs*1 ahead of our competitors and have supported the expansion of wireless communications. Applying this technology to gallium nitride (GaN), we have greatly contributed to the miniaturization and higher efficiency of high-speed mobile communications (LTE) base stations."
+},
+{
+"t": "p",
+"x": "In addition, for the introduction of next generation 5G networks, we aim to create advanced devices with higher frequency and higher efficiency. Using high power and high efficiency features, we are pushing ahead with applications for larger communications capacity among base stations and satellites as well as solid state radar. HEMTs are integrated into MMICs*2, which are used in millimeter wave automotive radar."
+}
+]
+},
+"capital-goods": {
+"title": "CAPITAL GOODS",
+"blocks": [
+{
+"t": "h",
+"l": 5,
+"x": "CAPITAL GOODS"
+},
+{
+"t": "h",
+"l": 2,
+"x": "\"Specialists in the supply of advanced solutions for machining high added value components for the most advanced industrial equipment\""
+},
+{
+"t": "h",
+"l": 2,
+"x": "DID YOU KNOW..."
+},
+{
+"t": "p",
+"x": "We offer a full range of solutions ranging from machines to fully automated production lines for the machining of critical components used in diverse industrial equipment such as machine tools or textile machines, industrial vehicles, metallurgical plants, machinery for construction or the paper industry, among others. We have solid experience in cutting-edge manufacturing processes and in the development of specific equipment that include state-of-the-art machining, inspection and measurement technology to reduce production times and ensure compliance, with the most stringent quality requirements"
+},
+{
+"t": "h",
+"l": 2,
+"x": "APPLICATIONS"
+},
+{
+"t": "p",
+"x": "BALLS SCREW NUT"
+},
+{
+"t": "p",
+"x": "Flexible and fast machining of threads"
+},
+{
+"t": "p",
+"x": "BARS & TUBES"
+},
+{
+"t": "p",
+"x": "Centerless grinding. Ready to grind 250 mm diameter bars."
+},
+{
+"t": "p",
+"x": "BEARING RINGS"
+},
+{
+"t": "p",
+"x": "BEARING ROLLS"
+},
+{
+"t": "p",
+"x": "The machine that offers a high precision machining"
+},
+{
+"t": "p",
+"x": "BIG SIZE NON-ELECTRIC MOTORS"
+},
+{
+"t": "p",
+"x": "Milling boring. High-performance machining solutions."
+},
+{
+"t": "p",
+"x": "CERAMIC PARTS"
+},
+{
+"t": "p",
+"x": "Internal grinding. Technologically advanced swiveling workhead for ceramic parts grinding."
+}
+]
+},
+"power": {
+"title": "ENERGY & INFRASTRUCTURE",
+"blocks": [
+{
+"t": "p",
+"x": "ENERGY & INFRASTRUCTURE"
+},
+{
+"t": "p",
+"x": "Sector Overview"
+},
+{
+"t": "p",
+"x": "Teko Global Vision Group delivers advanced energy infrastructure technology through our integrated sourcing network. We serve Pakistan's power generation, transmission, and distribution sectors with high-quality equipment and systems. Our capabilities span conventional and renewable energy, grid modernization, and critical infrastructure support, ensuring reliable and efficient energy delivery."
+},
+{
+"t": "p",
+"x": "A- Key Capabilities"
+},
+{
+"t": "p",
+"x": "Capability"
+},
+{
+"t": "p",
+"x": "Description"
+},
+{
+"t": "p",
+"x": "Energy Generation Support"
+},
+{
+"t": "p",
+"x": "Equipment and materials for conventional and renewable energy generation"
+},
+{
+"t": "p",
+"x": "Transmission & Distribution"
+},
+{
+"t": "p",
+"x": "Critical equipment for power transmission and distribution networks"
+},
+{
+"t": "p",
+"x": "Grid Modernization"
+},
+{
+"t": "p",
+"x": "Advanced systems for smart grid applications and power quality management"
+},
+{
+"t": "p",
+"x": "Specialized Materials"
+},
+{
+"t": "p",
+"x": "High-grade alloys and specialized materials for energy infrastructure"
+},
+{
+"t": "p",
+"x": "Logistics Integration"
+},
+{
+"t": "p",
+"x": "Seamless logistics through Tashkur Logistics for project delivery"
+},
+{
+"t": "p",
+"x": "B- Solutions We Provide"
+},
+{
+"t": "p",
+"x": "Solution"
+},
+{
+"t": "p",
+"x": "Description"
+},
+{
+"t": "p",
+"x": "Key Applications"
+},
+{
+"t": "p",
+"x": "Energy Generation"
+},
+{
+"t": "p",
+"x": "Equipment and materials for power generation plants, including turbines, generators, control systems, and safety systems"
+},
+{
+"t": "p",
+"x": "Energy, thermal, and renewable generation"
+},
+{
+"t": "p",
+"x": "Transmission & Distribution"
+},
+{
+"t": "p",
+"x": "Transformers, switchgear, circuit breakers, insulators, and transmission line components"
+},
+{
+"t": "p",
+"x": "Transmission substations, distribution networks, grid infrastructure"
+},
+{
+"t": "p",
+"x": "Grid Modernization"
+},
+{
+"t": "p",
+"x": "SCADA systems, protection relays, power quality monitoring, and automation solutions"
+},
+{
+"t": "p",
+"x": "Renewable Energy"
+},
+{
+"t": "p",
+"x": "Solar systems, wind energy, hybrid solutions, and energy storage systems"
+},
+{
+"t": "p",
+"x": "Utility-scale renewable projects, distributed generation, off-grid solutions"
+},
+{
+"t": "p",
+"x": "C- Our Advantage"
+},
+{
+"t": "p",
+"x": "Direct Global Sourcing"
+},
+{
+"t": "p",
+"x": "Integrated Logistics"
+},
+{
+"t": "p",
+"x": "Technical Support"
+},
+{
+"t": "p",
+"x": "25+ Years Experience"
+},
+{
+"t": "p",
+"x": "Access to leading equipment manufacturers at competitive prices"
+},
+{
+"t": "p",
+"x": "Tashkur Logistics ensures timely delivery and customs clearance"
+},
+{
+"t": "p",
+"x": "Installation, commissioning, and after-sales service"
+},
+{
+"t": "p",
+"x": "Proven track record in Pakistan's energy sector"
+}
+]
+},
+"facilities": {
+"title": "Facilities",
+"blocks": [
+{
+"t": "h",
+"l": 1,
+"x": "Manufacturing Facilities"
+},
+{
+"t": "p",
+"x": "The Company has its own manufacturing facilities in Islamabad Pakistan which has ultra-modern infrastructure and equipped with state-of-the-art machinery to Fabricate world-class customised products at competitive cost. These facilities are near to OEM Customers which ensures logistics cost savings and just-in-time delivery. Our manufacturing facilities are ISO Certified. Supply of quality products at competitive cost and meeting stringent timelines have always been our hallmark. Customer engagement is as old as our history and our track record of scaling up capacities in always line with our customers’ growth plans. These manufacturing facilities are equipped with world class latest machinery and precision tools which synergies our productivity, cost efficiency and quality. At Teko, we aspire to lead the “Make in Pakistan” drive from the front in all our business segments. The same aspiration shall sustain our quest for the best in manufacturing. The factory situated on Company’s land and strategically located near to the OEMs. Provision is viable to enhance the capacity for additional future customers and supply. This gives us the ample scope for further expansion and scaling-up the business keeping in view the growth prospects. We are now developing new technologies and products in response to technological innovations in the power infrastructure sector, such as widespread use of renewable energy and info-communications technologies. More specifically, we are conducting R&D in elemental technologies to create products, equipment and systems that are essential for power networks."
+},
+{
+"t": "h",
+"l": 1,
+"x": "Research & Development Center"
+},
+{
+"t": "p",
+"x": "Teko R&D Centre support ongoing operations, product renewal and drive innovations to create future business opportunities. The experience and competence of the organization ensure its excellence in key areas. Teko R&D Centre coordinates the Group’s external research and development partnerships. Teko is taking part in several collaboration projects that strengthen and complement our own expertise and resources. We work together with bilateral and multi-stakeholder projects with partners from businesses, institutes, and higher education in Pakistan and abroad. These projects may be fully financed by Teko or jointly with local, regional, national and internationals financing organization. One prerequisite for Teko to take part in external projects is that these must have a distinct link to Teko’s strategies and priorities."
+},
+{
+"t": "p",
+"x": "The Teko R&D Centre works continuously to ensure that externally generated results are used in internal projects and to add up products, quality, and business value. We have a well-established procedure to evaluate and priorities the submitted joint venture projects/proposals from our potential partners. We strive to achieve a balanced external project portfolio comprising both long-term, knowledge-building and product-centric activities. The world is changing at a rapid pace, so are the requirements of our customers. Our quest to provide the best possible solutions to their needs is backed by our Research and Development (R&D) prowess."
+},
+{
+"t": "h",
+"l": 2,
+"x": "State-Of-The-Art Laboratory"
+},
+{
+"t": "p",
+"x": "Our technology centre has state-of-the-art laboratory that places the centre at the forefront both nationally, and internationally in advanced manufacturing."
+},
+{
+"t": "p",
+"x": "Prototype workshop"
+},
+{
+"t": "p",
+"x": "Ultra-precision metrology laboratory"
+},
+{
+"t": "p",
+"x": "Inspection and measurement laboratory"
+},
+{
+"t": "p",
+"x": "High-performance dynamics laboratory"
+},
+{
+"t": "p",
+"x": "Composites laboratory"
+},
+{
+"t": "p",
+"x": "Laser laboratory"
+},
+{
+"t": "p",
+"x": "Machine and ultra-precision machines and processes laboratory"
+},
+{
+"t": "p",
+"x": "CNC and digital factory laboratory"
+},
+{
+"t": "p",
+"x": "Component testing laboratory"
+},
+{
+"t": "h",
+"l": 1,
+"x": "Certifications"
+},
+{
+"t": "p",
+"x": "We have received various awards from our customers and industry organization. Awards have been conferred on us at various points of time. A detailed list some of the awards given by our customers are given below."
+}
+]
+},
+"force-measurement": {
+"title": "FORCE MEASUREMENT",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "FORCE MEASUREMENT"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Load cells"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Dynamometers"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Torque sensors"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Torque meters"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Strain sensors"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Scales"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Crane scales"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Weighbridges"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Axle scales"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Pallet scales"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Onboard weighing systems"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Weight modules"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Weight indicators"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Weighing terminals"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Load indicators"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Other load measuring devices"
+}
+]
+},
+"application-finder": {
+"title": "APPLICATION FINDER",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "APPLICATION FINDER"
+},
+{
+"t": "h",
+"l": 2,
+"x": "We’re a highly collaborative and supportive team, coming together on every project to ensure our clients get the very best result."
+},
+{
+"t": "h",
+"l": 2,
+"x": "APPLICATIONS"
+},
+{
+"t": "p",
+"x": "ABS PUMP SHAFTS"
+},
+{
+"t": "p",
+"x": "AEROSPACE FASTENERS"
+},
+{
+"t": "p",
+"x": "ASSEMBLED GAS TURBINE ROTOR"
+},
+{
+"t": "p",
+"x": "COUPLINGS"
+},
+{
+"t": "p",
+"x": "CERAMIC PARTS"
+},
+{
+"t": "p",
+"x": "BLADE TIP"
+}
+]
+},
+"cyber-security-rd-office": {
+"title": "Cyber-security R&D Office",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Cyber-security R&D Office"
+},
+{
+"t": "h",
+"l": 2,
+"x": "OVERVIEW"
+},
+{
+"t": "p",
+"x": "We are developing cyberattack countermeasures for network-connected equipment in our five business segments, that is, infocommunications, automotive, environment and energy, electronics, and industrial materials. We are also engaged in research on advanced cybersecurity in cooperation with the SEI-AIST Cyber Security Collaborative Research Laboratory established jointly by Sumitomo Electric and the National Institute of Advanced Industrial Science and Technology (AIST)."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Automotive Security"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Cyberattack detection, prevention, and cryptographic technology for vehicle."
+},
+{
+"t": "p",
+"x": "We are conducting R&D in automotive cybersecurity, which is required in conjunction with the appearance of autonomous driving and connected vehicles."
+},
+{
+"t": "p",
+"x": "The focus of our R&D is on unknown cyberattack detection for automotive networks employing analysis technology and machine learning, as well as on the application of the latest cryptographic technology to in-vehicle equipment and communications."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Cyber-Physical Security"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Hardware and software security technology for IoT devices"
+},
+{
+"t": "p",
+"x": "IoT development has brought about an expanding interaction between physical space and cyberspace, and new threats, such as cyber-physical attacks and physical-cyberattacks, are emerging. New security measures are needed."
+},
+{
+"t": "p",
+"x": "Our efforts are directed toward developing countermeasure technologies from both a hardware and software perspective."
+}
+]
+},
+"energy": {
+"title": "ENERGY",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "ENERGY"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Specialists in the supply of advanced solutions that guarantee reliability, precision and a high productivity required by the energy sector"
+},
+{
+"t": "h",
+"l": 2,
+"x": "DID YOU KNOW..."
+},
+{
+"t": "p",
+"x": "We offer advanced solutions for the manufacture of key components for different equipment used for power generation in the wind energy, nuclear energy, gas and hydroelectric power sectors."
+},
+{
+"t": "p",
+"x": "We have solid experience in the most advanced manufacturing processes and in the development of specific equipment that ensure precision and quality required in the energy sector."
+},
+{
+"t": "p",
+"x": "We provide custom solutions for high-value-added components such as hubs, frames, components of speed multipliers, bodies and shafts of turbines, generators, compressors, rotor housing, planetary gears, tower, ring, etc."
+},
+{
+"t": "h",
+"l": 2,
+"x": "APPLICATIONS"
+},
+{
+"t": "p",
+"x": "ASSEMBLED GAS TURBINE ROTOR"
+},
+{
+"t": "p",
+"x": "External grinding. Rotor assemblies of gas turbines are ground in either dry conditions or using emulsion systems according to customer requirements."
+},
+{
+"t": "p",
+"x": "BEARINGS"
+},
+{
+"t": "p",
+"x": "DD SHAFT"
+},
+{
+"t": "p",
+"x": "Turning. High-performance solutions with high-precision results and high productivity."
+},
+{
+"t": "p",
+"x": "GAS AND STEAM TURBINE CASING"
+},
+{
+"t": "p",
+"x": "Milling, boring and turning. High-performance machining solutions."
+},
+{
+"t": "p",
+"x": "HUB"
+},
+{
+"t": "p",
+"x": "Milling boring. High-precision, reliable machining results with the minimum number of set-ups."
+},
+{
+"t": "p",
+"x": "NACELLE"
+},
+{
+"t": "p",
+"x": "Milling boring. High-precision, reliable machining results with the minimum number of set-ups."
+}
+]
+},
+"case-studies": {
+"title": "Case Studies",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "CASE STUDIES"
+},
+{
+"t": "h",
+"l": 3,
+"x": "BOMBARDIER TRANSPORTATION"
+},
+{
+"t": "p",
+"x": "Improvement in key manufacturing processes"
+},
+{
+"t": "h",
+"l": 3,
+"x": "COOPER ROLLER BEARINGS"
+},
+{
+"t": "p",
+"x": "Complete grinding and turning solution for heavy duty bearings"
+},
+{
+"t": "h",
+"l": 3,
+"x": "KINKELE"
+},
+{
+"t": "p",
+"x": "High levels of machine adaptation for high precision and productivity requirements"
+},
+{
+"t": "h",
+"l": 3,
+"x": "GEOCAM"
+},
+{
+"t": "p",
+"x": "Excellent stock removal and high-precision finishes"
+},
+{
+"t": "h",
+"l": 3,
+"x": "GRUPOS DIFERENCIALES"
+},
+{
+"t": "p",
+"x": "Customised grinding machines for machining gears"
+},
+{
+"t": "h",
+"l": 3,
+"x": "LYMINGTON PRECISION ENGINEERS"
+},
+{
+"t": "p",
+"x": "Grinding of large components with wall cross-sections 2 mm thick"
+}
+]
+},
+"energy-and-electronics-materials-laboratory": {
+"title": "Energy and Electronics Materials Laboratory",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Energy and Electronics Materials Laboratory"
+},
+{
+"t": "h",
+"l": 5,
+"x": "OVERVIEW"
+},
+{
+"t": "p",
+"x": "We contributes to the development of products and technologies in the Group’s extensive business fields by leveraging our core technologies for metal, inorganic, and polymer materials as well as electrochemistry."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Metal and Inorganic Material Technology"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Keywords: copper wire, continuous casting, plastic forming, composite materials, surface treatment, porous metal"
+},
+{
+"t": "p",
+"x": "We are developing copper alloy wires used for wiring harnesses contributing to vehicle light-weighting and manufacturing processes of oxygen-free copper wires for magnet wires for xEV, using our technologies for continuous casting and plastic forming."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Polymer Material Technology"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Keywords: polymer synthesis, resin formulation, polymer alloy, nano-composite"
+},
+{
+"t": "p",
+"x": "Employing polymer synthesis and resin formulation technologies, we have been developing a wide array of products such as electric wires and cables in the fields of environment and energy, electronics, and automotive, as well as magnet wires for environment-friendly vehicles. We are also working on the development of newly functional and high performance polymer materials through nano-sized material structure control (polymer alloy and nano-composite)."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Fine Circuit Fabrication Technology"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Keywords: flexible printed circuit, fine pich, high aspect"
+},
+{
+"t": "p",
+"x": "To accommodate the need for high-density and fine circuits, we are developing fine circuit products based on our unique material, plating, and process technology. We are also working on their application to our electronics products."
+}
+]
+},
+"defence": {
+"title": "STRATEGIC & GOVERNMENT SOLUTIONS",
+"blocks": [
+{
+"t": "h",
+"l": 6,
+"x": "STRATEGIC & GOVERNMENT SOLUTIONS"
+},
+{
+"t": "p",
+"x": "Sector Overview"
+},
+{
+"t": "p",
+"x": "Teko Global Vision Group provides precision engineering and global sourcing solutions for Pakistan's strategic and government sectors. With 25 years of deep presence in China and official representative status for leading manufacturers, we deliver high-quality components, systems, and technology to government organizations and strategic institutions. Our integrated group structure—including Teko Global Vision (Pakistan), Tianjin Hanex Technology (China), Foshan H&T World (Hong Kong), and Tashkur Logistics (Pakistan)—ensures end-to-end control from sourcing to delivery."
+},
+{
+"t": "p",
+"x": "A- Key Capabilities"
+},
+{
+"t": "p",
+"x": "Precision Manufacturing"
+},
+{
+"t": "p",
+"x": "Description"
+},
+{
+"t": "p",
+"x": "Global Sourcing"
+},
+{
+"t": "p",
+"x": "High-precision components manufactured to international quality standards (ISO, MIL-SPEC, ASTM)"
+},
+{
+"t": "p",
+"x": "Global Sourcing"
+},
+{
+"t": "p",
+"x": "Direct access to leading manufacturers in China, Europe, and USA through our 25-year network"
+},
+{
+"t": "p",
+"x": "Quality Assurance"
+},
+{
+"t": "p",
+"x": "Full material traceability, certification, and testing for all supplied components"
+},
+{
+"t": "p",
+"x": "B- Solutions We Provide"
+},
+{
+"t": "p",
+"x": "Solution"
+},
+{
+"t": "p",
+"x": "Description"
+},
+{
+"t": "p",
+"x": "Key Applications"
+},
+{
+"t": "p",
+"x": "Land Systems Support"
+},
+{
+"t": "p",
+"x": "Supply of precision components and systems for land-based platforms, tactical vehicles, and support systems"
+},
+{
+"t": "p",
+"x": "Vehicle components, tactical systems, precision parts"
+},
+{
+"t": "p",
+"x": "Surveillance & Detection Systems"
+},
+{
+"t": "p",
+"x": "Advanced radar, thermal imaging, night vision, and detection equipment for government applications"
+},
+{
+"t": "p",
+"x": "Border surveillance, coastal monitoring, security operations"
+},
+{
+"t": "p",
+"x": "Communication Systems"
+},
+{
+"t": "p",
+"x": "Secure and reliable communication solutions including C4I systems and encryption technology"
+},
+{
+"t": "p",
+"x": "Tactical communication, command and control, secure data transmission"
+},
+{
+"t": "p",
+"x": "C- Our Advantage"
+},
+{
+"t": "p",
+"x": "25 Years Deep in China"
+},
+{
+"t": "p",
+"x": "Official Representative"
+},
+{
+"t": "p",
+"x": "Security Cleared"
+},
+{
+"t": "p",
+"x": "End-to-End Control"
+},
+{
+"t": "p",
+"x": "Direct access to verified manufacturers, established relationships, competitive pricing"
+},
+{
+"t": "p",
+"x": "Authorized partner of leading manufacturers – genuine products, warranties, direct support"
+},
+{
+"t": "p",
+"x": "Trusted by strategic organizations – full compliance and confidentiality"
+},
+{
+"t": "p",
+"x": "From sourcing to delivery through our integrated group structure"
+}
+]
+},
+"gas-booster-systems": {
+"title": "Gas Booster Systems",
+"blocks": [
+{
+"t": "h",
+"l": 1,
+"x": "Gas Booster Systems"
+},
+{
+"t": "h",
+"l": 6,
+"x": "Custom Gas Booster Systems"
+},
+{
+"t": "p",
+"x": "Teko Global Gas Booster Systems provide compact, portable sources for increasing gas pressures. The Gas Booster Systems require no electrical power, providing a safe and economical operation."
+},
+{
+"t": "p",
+"x": "TYPICAL APPLICATIONS:"
+},
+{
+"t": "ul",
+"items": [
+"Boost low pressure gasses to higher pressures",
+"Testing",
+"Increase and maintain gas pressures for gas bottles",
+"Boosting liquid gas vapor of gas generator pressures to bottle pressures"
+]
+},
+{
+"t": "p",
+"x": "Start a Project"
+},
+{
+"t": "h",
+"l": 5,
+"x": "Looking For Pressure Equipment or Service?"
+},
+{
+"t": "p",
+"x": "Teko Corporation specializes in the design, development and manufacture of high pressure pumps and gas systems. Our expertise in design and engineering enables us to create specialized systems that are tailored to meet the unique needs of your application."
+},
+{
+"t": "p",
+"x": "Contact Us o Get Started"
+}
+]
+},
+"people-and-talent": {
+"title": "People and Talent",
+"blocks": [
+{
+"t": "p",
+"x": "We know that talented, energetic individuals are the key to our success. We go to great lengths to hire employees who welcome the challenge of not only meeting our customers’ needs today but anticipating their needs for tomorrow. Headquartered Islamabad, site office in Rawalpindi Pakistan, Tianjin, Hongkong China, Teko is an international company with offices located around the world. Our employees are creative and passionate individuals working in areas from engineering and sales to distribution and product marketing. We offer a supportive environment where individuals are encouraged to develop their skills and talents to their fullest potential."
+},
+{
+"t": "p",
+"x": "Job Postings"
+},
+{
+"t": "p",
+"x": "If you have the enthusiasm and experience it takes to be part of a global market leader, we may be the right fit for you. To apply for open positions within Teko."
+},
+{
+"t": "p",
+"x": "Our People"
+},
+{
+"t": "p",
+"x": "Our people have always been our strongest asset. Over the years, through vision, hard work, and dedication, we have grown into an industry-leading global company, with over 50% of our employees working from locations throughout the world. We understand, respect, and value the similarities and differences of our employees. For us, diversity is a business imperative to offer the finest service to a global customer base."
+},
+{
+"t": "p",
+"x": "Life at Teko"
+},
+{
+"t": "p",
+"x": "When you join Teko, you become more than just an employee. You join a family organization that stretches to all parts of the world. We offer comprehensive benefits options, professional development opportunities, and a growing, fast-paced global organization."
+}
+]
+},
+"privacy-policy": {
+"title": "Privacy Policy",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Privacy is a important factor"
+},
+{
+"t": "p",
+"x": "It is Teko Global Vision’s policy to respect your privacy regarding any information we may collect while operating our website. This Privacy Policy applies to teko.com.pk (hereinafter, “us”, “we”, or “teko.com.pk“). We respect your privacy and are committed to protecting personally identifiable information you may provide us through the Website. We have adopted this privacy policy (“Privacy Policy”) to explain what information may be collected on our Website, how we use this information, and under what circumstances we may disclose the information to third parties. This Privacy Policy applies only to information we collect through the Website and does not apply to our collection of information from other sources."
+},
+{
+"t": "p",
+"x": "This Privacy Policy, together with the Terms of service posted on our Website, set forth the general rules and policies governing your use of our Website. Depending on your activities when visiting our Website, you may be required to agree to additional terms of service."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Contents"
+},
+{
+"t": "p",
+"x": "Click below to jump to any section of this privacy policy:"
+},
+{
+"t": "p",
+"x": "Website Visitors"
+},
+{
+"t": "p",
+"x": "Security"
+},
+{
+"t": "p",
+"x": "Advertisements"
+},
+{
+"t": "p",
+"x": "Links To External Sites"
+},
+{
+"t": "p",
+"x": "Teko Global Vision uses Google AdWords for remarketing"
+},
+{
+"t": "p",
+"x": "Protection of Certain Personally-Identifying Information"
+},
+{
+"t": "p",
+"x": "Affiliate Disclosure"
+},
+{
+"t": "p",
+"x": "Cookies"
+},
+{
+"t": "p",
+"x": "E-commerce"
+},
+{
+"t": "p",
+"x": "Business Transfers"
+},
+{
+"t": "p",
+"x": "Privacy Policy Changes"
+},
+{
+"t": "p",
+"x": "Contact Information & Credit"
+},
+{
+"t": "h",
+"l": 2,
+"x": "1. Website Visitors"
+},
+{
+"t": "p",
+"x": "Like most website operators, Teko Global Vision collects non-personally-identifying information of the sort that web browsers and servers typically make available, such as the browser type, language preference, referring site, and the date and time of each visitor request. Teko Global Vision’s purpose in collecting non-personally identifying information is to better understand how Teko Global Vision’s visitors use its website. From time to time, Teko Global Vision may release non-personally-identifying information in the aggregate, e.g., by publishing a report on trends in the usage of its website."
+},
+{
+"t": "p",
+"x": "Teko Global Vision also collects potentially personally-identifying information like Internet Protocol (IP) addresses for logged in users and for users leaving comments on https://teko.com.pk/ blog posts. Teko Global Vision only discloses logged in user and commenter IP addresses under the same circumstances that it uses and discloses personally-identifying information as described below."
+},
+{
+"t": "p",
+"x": "Back to table of contents"
+},
+{
+"t": "h",
+"l": 2,
+"x": "2. Security"
+},
+{
+"t": "p",
+"x": "The security of your Personal Information is important to us, but remember that no method of transmission over the Internet, or method of electronic storage is 100% secure. While we strive to use commercially acceptable means to protect your Personal Information, we cannot guarantee its absolute security."
+},
+{
+"t": "p",
+"x": "Back to table of contents"
+},
+{
+"t": "h",
+"l": 2,
+"x": "3. Advertisements"
+},
+{
+"t": "p",
+"x": "Ads appearing on our website may be delivered to users by advertising partners, who may set cookies. These cookies allow the ad server to recognize your computer each time they send you an online advertisement to compile information about you or others who use your computer. This information allows ad networks to, among other things, deliver targeted advertisements that they believe will be of most interest to you. This Privacy Policy covers the use of cookies by Teko Global Vision and does not cover the use of cookies by any advertisers."
+},
+{
+"t": "p",
+"x": "Back to table of contents"
+},
+{
+"t": "h",
+"l": 2,
+"x": "4. Links To External Sites"
+},
+{
+"t": "p",
+"x": "Our Service may contain links to external sites that are not operated by us. If you click on a third party link, you will be directed to that third party’s site. We strongly advise you to review the Privacy Policy and terms of service of every site you visit."
+},
+{
+"t": "p",
+"x": "We have no control over, and assume no responsibility for the content, privacy policies or practices of any third party sites, products or services."
+},
+{
+"t": "p",
+"x": "Back to table of contents"
+},
+{
+"t": "h",
+"l": 2,
+"x": "5. Teko uses Google AdWords for remarketing"
+},
+{
+"t": "p",
+"x": "Teko Global Vision uses the remarketing services to advertise on third party websites (including Google) to previous visitors to our site. It could mean that we advertise to previous visitors who haven’t completed a task on our site, for example using the contact form to make an enquiry. This could be in the form of an advertisement on the Google search results page, or a site in the Google Display Network. Third-party vendors, including Google, use cookies to serve ads based on someone’s past visits. Of course, any data collected will be used in accordance with our own privacy policy and Google’s privacy policy."
+},
+{
+"t": "p",
+"x": "You can set preferences for how Google advertises to you using the Google Ad Preferences page, and if you want to you can opt out of interest-based advertising entirely by cookie settings or permanently using a browser plugin."
+},
+{
+"t": "p",
+"x": "Back to table of contents"
+},
+{
+"t": "h",
+"l": 2,
+"x": "6. Protection of Certain Personally-Identifying Information"
+},
+{
+"t": "p",
+"x": "Teko Global Vision discloses potentially personally-identifying and personally-identifying information only to those of its employees, contractors and affiliated organizations that (i) need to know that information in order to process it on Teko Global Vision’s behalf or to provide services available at Teko Global Vision’s website, and (ii) that have agreed not to disclose it to others. Some of those employees, contractors and affiliated organizations may be located outside of your home country; by using Teko Global Vision’s website, you consent to the transfer of such information to them. Teko Global Vision will not rent or sell potentially personally-identifying and personally-identifying information to anyone. Other than to its employees, contractors and affiliated organizations, as described above, Teko Global Vision discloses potentially personally-identifying and personally-identifying information only in response to a subpoena, court order or other governmental request, or when Teko Global Vision believes in good faith that disclosure is reasonably necessary to protect the property or rights of Teko Global Vision, third parties or the public at large."
+},
+{
+"t": "p",
+"x": "If you are a registered user of https://teko.com.pk/ and have supplied your email address, Teko Global Vision may occasionally send you an email to tell you about new features, solicit your feedback, or just keep you up to date with what’s going on with Teko Global Vision and our products. We primarily use our blog to communicate this type of information, so we expect to keep this type of email to a minimum. If you send us a request (for example via a support email or via one of our feedback mechanisms), we reserve the right to publish it in order to help us clarify or respond to your request or to help us support other users. Teko Global Vision takes all measures reasonably necessary to protect against the unauthorized access, use, alteration or destruction of potentially personally-identifying and personally-identifying information."
+},
+{
+"t": "p",
+"x": "Back to table of contents"
+},
+{
+"t": "h",
+"l": 2,
+"x": "7. Affiliate Disclosure"
+},
+{
+"t": "p",
+"x": "This site uses affiliate links and does earn a commission from certain links. This does not affect your purchases or the price you may pay."
+},
+{
+"t": "p",
+"x": "Back to table of contents"
+},
+{
+"t": "h",
+"l": 2,
+"x": "8. Cookies"
+},
+{
+"t": "p",
+"x": "To enrich and perfect your online experience, Teko Global Vision uses “Cookies”, similar services provided by others to display personalized content, appropriate advertising and store your preferences on your computer."
+},
+{
+"t": "p",
+"x": "A cookie is a string of information that a website stores on a visitor’s computer, and that the visitor’s browser provides to the website each time the visitor returns. MS Learning Technologies uses cookies to help Teko Global Vision identify and track visitors, their usage of https://teko.com.pk/, and their website access preferences. Teko Global Vision visitors who do not wish to have cookies placed on their computers should set their browsers to refuse cookies before using Teko Global Vision’s websites, with the drawback that certain features of Teko Global Vision’s websites may not function properly without the aid of cookies."
+},
+{
+"t": "p",
+"x": "By continuing to navigate our website without changing your cookie settings, you hereby acknowledge and agree to Teko Global Vision’s use of cookies."
+},
+{
+"t": "p",
+"x": "Back to table of contents"
+},
+{
+"t": "h",
+"l": 2,
+"x": "9. E-commerce"
+},
+{
+"t": "p",
+"x": "Those who engage in transactions with Teko Global Vision – by purchasing Teko Global Vision’s services or products, are asked to provide additional information, including as necessary the personal and financial information required to process those transactions. In each case, Teko Global Vision collects such information only insofar as is necessary or appropriate to fulfill the purpose of the visitor’s interaction with Teko Global Vision. Teko Global Vision does not disclose personally-identifying information other than as described below. And visitors can always refuse to supply personally-identifying information, with the caveat that it may prevent them from engaging in certain website-related activities."
+},
+{
+"t": "p",
+"x": "Back to table of contents"
+},
+{
+"t": "h",
+"l": 2,
+"x": "10. Business Transfers"
+},
+{
+"t": "p",
+"x": "If Teko Global Vision, or substantially all of its assets, were acquired, or in the unlikely event that Teko Global vision goes out of business or enters bankruptcy, user information would be one of the assets that is transferred or acquired by a third party. You acknowledge that such transfers may occur, and that any acquirer of Teko Global Vision may continue to use your personal information as set forth in this policy."
+},
+{
+"t": "p",
+"x": "Back to table of contents"
+},
+{
+"t": "h",
+"l": 2,
+"x": "11. Privacy Policy Changes"
+},
+{
+"t": "p",
+"x": "Although most changes are likely to be minor, Teko Global Vision may change its Privacy Policy from time to time, and in Teko Global Vision’s sole discretion. Teko Global Vision encourages visitors to frequently check this page for any changes to its Privacy Policy. Your continued use of this site after any change in this Privacy Policy will constitute your acceptance of such change."
+},
+{
+"t": "p",
+"x": "Back to table of contents"
+},
+{
+"t": "h",
+"l": 2,
+"x": "12. Contact Information & Credit"
+},
+{
+"t": "p",
+"x": "This privacy policy was created at privacyterms.io privacy policy generator. If you have any questions about our Privacy Policy, please contact us via email or phone."
+},
+{
+"t": "p",
+"x": "Back to table of contents"
+}
+]
+},
+"medical-new": {
+"title": "HEALTHCARE & MEDICAL TECHNOLOGY",
+"blocks": [
+{
+"t": "p",
+"x": "HEALTHCARE & MEDICAL TECHNOLOGY"
+},
+{
+"t": "p",
+"x": "Sector Overview"
+},
+{
+"t": "p",
+"x": "Teko Global Vision Group is expanding into cancer medicine and oncology, leveraging our 25-year legacy and deep sourcing network in China. As the official agent for leading Chinese medical device manufacturers, we supply world-class diagnostic, therapeutic, and hospital equipment to healthcare institutions. Our vision is to support Pakistan's fight against cancer by providing the world's most advanced medical technology."
+},
+{
+"t": "p",
+"x": "A- Key Capabilities"
+},
+{
+"t": "p",
+"x": "Capability"
+},
+{
+"t": "p",
+"x": "Description"
+},
+{
+"t": "p",
+"x": "Radiotherapy Solutions"
+},
+{
+"t": "p",
+"x": "Advanced radiation therapy equipment for cancer treatment"
+},
+{
+"t": "p",
+"x": "Diagnostic Imaging"
+},
+{
+"t": "p",
+"x": "Comprehensive imaging solutions from MRI to ultrasound"
+},
+{
+"t": "p",
+"x": "Cancer Medicine"
+},
+{
+"t": "p",
+"x": "Cyclotrons, gamma cameras, and radiopharmaceuticals"
+},
+{
+"t": "p",
+"x": "Hospital Equipment"
+},
+{
+"t": "p",
+"x": "Complete hospital furniture and equipment solutions"
+},
+{
+"t": "p",
+"x": "Official Agent Status"
+},
+{
+"t": "p",
+"x": "Authorized representative of leading Chinese medical device manufacturers"
+},
+{
+"t": "p",
+"x": "B- Solutions We Provide"
+},
+{
+"t": "p",
+"x": "Solution"
+},
+{
+"t": "p",
+"x": "Description"
+},
+{
+"t": "p",
+"x": "Key Applications"
+},
+{
+"t": "p",
+"x": "Radiotherapy"
+},
+{
+"t": "p",
+"x": "Linear Accelerators (LINACs), Brachytherapy Systems, Treatment Planning Systems"
+},
+{
+"t": "p",
+"x": "External beam radiation therapy, internal radiation therapy, cancer treatment"
+},
+{
+"t": "p",
+"x": "Diagnostic Imaging"
+},
+{
+"t": "p",
+"x": "MRI, CT, PET-CT, SPECT-CT, Ultrasound, Mammography"
+},
+{
+"t": "p",
+"x": "Diagnosis, screening, treatment monitoring"
+},
+{
+"t": "p",
+"x": "Cancer Medicine"
+},
+{
+"t": "p",
+"x": "Cyclotrons, Gamma Cameras, Radiopharmaceuticals, Production Equipment"
+},
+{
+"t": "p",
+"x": "Hospital Equipment"
+},
+{
+"t": "p",
+"x": "Hospital Beds, ICU Equipment, Surgical Equipment, Laboratory Equipment, Sterilization Equipment"
+},
+{
+"t": "p",
+"x": "Patient care, intensive care, surgery, laboratory, infection control"
+},
+{
+"t": "p",
+"x": "C- Our Advantage"
+},
+{
+"t": "p",
+"x": "Direct China Sourcing"
+},
+{
+"t": "p",
+"x": "Official Agent Status"
+},
+{
+"t": "p",
+"x": "Integrated Logistics"
+},
+{
+"t": "p",
+"x": "Complete Lifecycle Support"
+},
+{
+"t": "p",
+"x": "Access to world-class medical device manufacturers"
+},
+{
+"t": "p",
+"x": "Genuine products, full warranties, OEM technical support"
+},
+{
+"t": "p",
+"x": "Tashkur Logistics ensures safe and timely delivery"
+},
+{
+"t": "p",
+"x": "Installation, commissioning, training, and after-sales support"
+}
+]
+},
+"power-device-development-division": {
+"title": "Power Device Development Division",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Power Device Development Division"
+},
+{
+"t": "h",
+"l": 2,
+"x": "OVERVIEW"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Silicon carbide (SiC)"
+},
+{
+"t": "p",
+"x": "Silicon carbide (SiC) is a promising material for high power and high efficiency power devices which promote an advanced, energy-saving society. We are developing SiC crystals and epitaxial wafers using high-quality and cost effective growth technology (MPZ™*). Newly designed SiC power transistors and modules with low power loss and high blocking voltage are also being developed. Our power system equipment will incorporate these SiC power devices in the near future."
+},
+{
+"t": "h",
+"l": 2,
+"x": "High Quality SiC Crystal and Epitaxial Wafer"
+},
+{
+"t": "p",
+"x": "We are developing high quality and large diameter SiC crystals using MPZ™ technology that accurately controls temperature and reaction processes during crystal growth. Single crystal epitaxial layers are grown on sliced and mirror polished SiC wafers using chemical vapor deposition (CVD). MPZ™ offers high quality epitaxial wafers with world top-level uniformity, and enables a defect-free area of more than 99% of the wafer surface. The wafers have been rolled out under the trade name of EpiEra™, and were awarded 2018 Semiconductor of the Year Grand Prix Award in the electronic material division, which is sponsored by Electronic Device Industry News."
+},
+{
+"t": "p",
+"x": "SiC power transistors are fabricated on epitaxial wafers through semiconductor processes such as ion implantation, insulating film formation, and electrode formation."
+},
+{
+"t": "h",
+"l": 2,
+"x": "High-Efficiency SiC Power Transistor"
+},
+{
+"t": "p",
+"x": "V-grooved trench metal oxide semiconductor field effect transistors (VMOSFETs) have been newly developed by utilizing unique crystal planes. VMOSFETs have superior features such as high efficiency, high blocking voltage, and high stability under severe environments. A large current (200 A per single chip) has been achieved, which is suitable for electric vehicles (EVs) and hybrid electric vehicles (HEVs)."
+},
+{
+"t": "p",
+"x": "Furthermore, as the theoretical limit of SiC is approached, we are developing next-generation VMOSFETs with the world’s lowest on-resistance in collaboration with the National Institute of Advanced Industrial Science and Technology."
+}
+]
+},
+"corporate": {
+"title": "Corporate",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Our Vision"
+},
+{
+"t": "p",
+"x": "After having established our skill and credibility at local industry now we are aiming at global expansion by focusing on international clients as well as retaining well-built relationships with our existing clients to become the most valued partner for our stakeholders."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Our Mission"
+},
+{
+"t": "ul",
+"items": [
+"We are committed to give our Customers, Total Satisfaction in terms of Quality, Cost and on time delivery.",
+"We shall pursue Continual Improvement in Product Quality by upgrading the Technology and Training to employees.",
+"We will aim to be the market leader in all our products through Global Competitiveness.",
+"We aim to continuously enhancing the value of stake holders."
+]
+},
+{
+"t": "h",
+"l": 2,
+"x": "Brands"
+},
+{
+"t": "p",
+"x": "Teko’s model is designed to be the best in the world at bringing our suppliers’ products to market on a global basis. We maintain strong relationships with the leading technology manufacturers and work closely with them to supply our customers with world-class products and services. Together, we focus on achieving operational excellence."
+},
+{
+"t": "p",
+"x": "Brands Name: Schneider Electric, Norgren, Lenze, Emotron, Eaton, Baumer, Parker, Pfeiffer, Rutronic, Habia, Thomson, Jaten, Kollmorgen, Huber, Wittmann, Nibco, Mcquay, Wika, Emka, Rexroth, Fortive, Morgan, Fluke, Halkey, Carmon, Garlock, Esco, Wilhelmsen, Emerson, Guhring, Zipper, Mazak, ASME, Takang, Zmat, Okuma, Haint, Sauer, ControlAir, Rud , ABB, Baumer, Burkert, Emotron, Lenze, Omron, SMC, Eaton and more."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Subsidiaries"
+},
+{
+"t": "ul",
+"items": [
+"Tianjin Hanex Technology Co., Ltd",
+"Foshan H&T World Co., Ltd",
+"Teko Logistics Pvt Ltd"
+]
+},
+{
+"t": "h",
+"l": 2,
+"x": "Innovation"
+},
+{
+"t": "p",
+"x": "We include the most advanced technologies in our products to offer the most competitive machining solution to the customer."
+},
+{
+"t": "p",
+"x": "We work together with our technological centre specialised in technologies included in our machines, to develop the most advanced solutions that make our machines more precise and productive, and to optimise machining processes to deliver solutions that are at the forefront of technology"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Quality Control"
+},
+{
+"t": "p",
+"x": "Teko provides products and services of the highest quality, performance, and reliability. We have developed a formal Quality Management System supported by all levels of management to achieve this goal. You can be assured when purchasing products from Teko that the level of quality achieved throughout the product delivery process will comply with the most demanding standards."
+},
+{
+"t": "p",
+"x": "Quality Policy"
+},
+{
+"t": "p",
+"x": "Be the world’s leader in bringing to market RF, Wireless, and Energy technologies that exceed customer expectations by:"
+},
+{
+"t": "ul",
+"items": [
+"Supplying customers with world-class products and services that are of the highest quality, performance, and reliability",
+"Driving a “continuous improvement” culture globally within Teko that guides innovation forward to consistently provide products and services that meet the customer needs and applicable statutory and regulatory requirements",
+"Creating organisational excellence that responds to customer needs and achieves the highest level of customer satisfaction",
+"Planning and reviewing business quality objectives within all levels of the organisation"
+]
+},
+{
+"t": "h",
+"l": 2,
+"x": "Social Commitments"
+},
+{
+"t": "p",
+"x": "In Teko our actions rest on the principles of transparency, participation, and efficiency to transmit fundamental values to people, the environment and society. We are an active part of the communities we serve and with whom we collaborate. We strive to boost initiatives to improve culture, the environment, employment and welfare. For more than 60 years now, a part of the profits is invested in activities to provide value-added employment and progress in society."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Environment"
+},
+{
+"t": "p",
+"x": "Teko is committed to operating in an environmentally responsible manner. We continually evaluate our customers’ needs, our legal responsibilities, as well as our role as a corporate citizen in decreasing the pollution and waste our organization produces. As a leading global supplier of Engineered Solutions, we are implementing a formal environmental management system for our worldwide facilities to minimize the negative effects our operations have on our environment. If you have specific questions about the material content of the products we carry or would like more information about our environmental management system, please contact us"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Blog"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Press Room"
+},
+{
+"t": "p",
+"x": "Corporate News"
+},
+{
+"t": "p",
+"x": "Product News"
+},
+{
+"t": "p",
+"x": "Supplier News"
+},
+{
+"t": "p",
+"x": "Seminars and Events"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Certificates"
+},
+{
+"t": "p",
+"x": "1-Securities & Exchange Commission of Pakistan (SECP)Corporate Universal Certification no: 0075056"
+},
+{
+"t": "p",
+"x": "2-Federal Board of Revenue- Government of Pakistan NTN: 368501917 STN: 0300368501917."
+},
+{
+"t": "p",
+"x": "3- Taxpayer Registration Certificate (Iris) Registration no: 3520260660283"
+},
+{
+"t": "p",
+"x": "4-Pakistan Engineering Council Licence No. 46198"
+},
+{
+"t": "p",
+"x": "5-The Lahore Chamber of Commerce & Industry Membership number: 74167-C"
+},
+{
+"t": "p",
+"x": "6-ISO Certification, ISO-9001, 2015 Certificate No. 16542-Q15-001"
+}
+]
+},
+"emi-shielding": {
+"title": "EMI Shielding",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "EMI Shielding"
+},
+{
+"t": "p",
+"x": "1-Shielding gasket solutions & materials"
+},
+{
+"t": "p",
+"x": "2-PCB cans, gaskets, housings, grounding clips & boards"
+},
+{
+"t": "p",
+"x": "3-Conductive foam, EMI rubber & RFI sheets"
+},
+{
+"t": "p",
+"x": "4-EMI Measurements, EMC consulting/services & Sensor technology,"
+},
+{
+"t": "p",
+"x": "5-Faraday cages, standard & custom-made EMI shielded test boxes"
+},
+{
+"t": "p",
+"x": "6-Cable shielding materials & shielded entries material"
+},
+{
+"t": "p",
+"x": "7- EMI & RFID absorbers, ferrites & pyramids"
+},
+{
+"t": "p",
+"x": "8-EMP – EMI shielded racks"
+},
+{
+"t": "p",
+"x": "9-EMC windows, EMI displays & conductive transparent sheets"
+},
+{
+"t": "p",
+"x": "10-EMI tapes, EMC foils, conductive textiles & half conductive non-woven"
+},
+{
+"t": "p",
+"x": "11-Faraday tents, personal protection, EMI protection & shielding pouches"
+},
+{
+"t": "p",
+"x": "12-EMP – EMI – IP enclosures & PCB housings"
+},
+{
+"t": "p",
+"x": "13- EMI – EMP ventilation and dust panels"
+},
+{
+"t": "p",
+"x": "14- EMI coatings, conductive glues, thermal, lubricants and seals"
+},
+{
+"t": "p",
+"x": "15- EMI – EMP power, signal & data line filters"
+},
+{
+"t": "p",
+"x": "16- Mu-Metal – Amorphous Magnetic shielding materials"
+}
+]
+},
+"oil-gas": {
+"title": "OIL & GAS",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "OIL & GAS"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Specialists in the supply of advanced solutions and turnkey lines for the manufacture of components that are used in extreme conditions in the field of Oil&gas"
+},
+{
+"t": "h",
+"l": 2,
+"x": "DID YOU KNOW..."
+},
+{
+"t": "p",
+"x": "We offer a full range of solutions ranging from advanced machines to fully automated production lines for the oil and gas industry."
+},
+{
+"t": "p",
+"x": "Our offer includes turnkey solutions for turning couplings and pipes according to international standards, such as PREMIUM, API and GOST for the machining of high-pressure valves, ball valves and valve seat ring."
+},
+{
+"t": "p",
+"x": "We have solid experience in the most advanced manufacturing processes and in the development of specific equipment adapted to the oil and gas industry parts including: lathes, circular saws, band saws, grinding machines and, milling and boring machines."
+},
+{
+"t": "h",
+"l": 2,
+"x": "APPLICATIONS"
+},
+{
+"t": "p",
+"x": "BALL VALVE BALLS - UP TO 10”"
+},
+{
+"t": "p",
+"x": "Internal grinding. 75% reduction of cycle time in your ball vall ball grinding solution."
+},
+{
+"t": "p",
+"x": "COUPLINGS"
+},
+{
+"t": "p",
+"x": "Horizontal turning. Up to 24” coupling machining."
+},
+{
+"t": "p",
+"x": "DOWNHOLE TOOLS"
+},
+{
+"t": "p",
+"x": "Milling boring. High-flexibility and high precision solutions for machining downhole tools."
+},
+{
+"t": "p",
+"x": "FLUID END"
+},
+{
+"t": "p",
+"x": "Milling boring. High-precision, high-rigidity solutions for the machining of the fluid end."
+}
+]
+},
+"service-robotics": {
+"title": "SERVICE ROBOTICS",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Service Robotics"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Telepresence robots"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Reception robots"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Surveillance robots"
+},
+{
+"t": "h",
+"l": 3,
+"x": "UAVs"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Drone equipment"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Inspection robots"
+},
+{
+"t": "h",
+"l": 3,
+"x": "AGVs"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Cleaning robots"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Demolition robots"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Delivery robots"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Other service robots"
+}
+]
+},
+"aerospace": {
+"title": "AEROSPACE",
+"blocks": [
+{
+"t": "h",
+"l": 1,
+"x": "AEROSPACE"
+},
+{
+"t": "h",
+"l": 5,
+"x": "Specialists in the supply of advanced solutions for the manufacture and maintenance of critical components of aircraft engines and landing gear"
+},
+{
+"t": "h",
+"l": 2,
+"x": "DID YOU KNOW..."
+},
+{
+"t": "p",
+"x": "We offer unique solutions for the manufacture and maintenance of critical components of turbines of aircraft engines (rotor, stator, compressor vanes and main shafts) and for landing gear."
+},
+{
+"t": "p",
+"x": "We have solid experience in advanced manufacturing processes and in the development of specific equipment"
+},
+{
+"t": "p",
+"x": "incorporating the latest technology."
+},
+{
+"t": "p",
+"x": "This enables us to ensure compliance with requirements for reliability, production and quality demanded by original equipment manufacturers (OEMS) and leading companies worldwide in aircraft maintenance."
+},
+{
+"t": "h",
+"l": 2,
+"x": "APPLICATIONS"
+},
+{
+"t": "p",
+"x": "AEROSPACE FASTENERS"
+},
+{
+"t": "p",
+"x": "BLADE TIP"
+},
+{
+"t": "p",
+"x": "COMPRESSOR STATORS"
+},
+{
+"t": "p",
+"x": "LANDING GEAR"
+},
+{
+"t": "p",
+"x": "LANDING GEAR SHAFTS"
+},
+{
+"t": "p",
+"x": "LANDING GEAR STRUTS"
+}
+]
+},
+"contact-us": {
+"title": "Home",
+"blocks": [
+{
+"t": "h",
+"l": 5,
+"x": "Teko Global Vision Pvt Ltd"
+},
+{
+"t": "p",
+"x": "Your Gateway to Advanced Technology"
+},
+{
+"t": "p",
+"x": "Since 1998, we have served as a trusted partner for Precision engineering solutions and advanced technology procurement. With 25 years of deep presence in China and global sourcing from Europe and the USA, we deliver world-class solutions to Pakistan’s strategic, energy, healthcare, and industrial sectors."
+},
+{
+"t": "p",
+"x": "ISO 9001:2015 | PEC Licensed | Security Cleared"
+},
+{
+"t": "h",
+"l": 6,
+"x": "Global Sourcing & Integrated Logistics"
+},
+{
+"t": "p",
+"x": "From sourcing to delivery we control the entire supply chain with 25 years of deep presence in China and our own Logistics arm Tashkur Logistics. We deliver high quality equipment and material from global manufacturer directly to your facility."
+},
+{
+"t": "p",
+"x": "Direct China Sourcing | Integrated Logistics | Custom Clearance | Door to Door Delivery"
+},
+{
+"t": "p",
+"x": "Our Group Companies"
+},
+{
+"t": "p",
+"x": "Teko Global Vision (Pakistan)"
+},
+{
+"t": "p",
+"x": "Tianjin Hanex Technology (China)"
+},
+{
+"t": "p",
+"x": "Foshan H&T World (Hong Kong)"
+},
+{
+"t": "p",
+"x": "Tashkur Logistics Corporation (Pakistan)"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Our Sectors"
+},
+{
+"t": "p",
+"x": "Strategic & Government Solutions"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Our Sectors"
+},
+{
+"t": "p",
+"x": "Energy & Infrastructure"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Our Sectors"
+},
+{
+"t": "p",
+"x": "Healthcare & Medical Tech"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Our Sectors"
+},
+{
+"t": "p",
+"x": "Industrial & Manufacturing"
+},
+{
+"t": "p",
+"x": "Trusted by Pakistan’s Leading Organizations"
+},
+{
+"t": "p",
+"x": "Government Institutions | Strategic Organizations |"
+},
+{
+"t": "p",
+"x": "Energy Sector | Healthcare Sector | Industrial Sector"
+},
+{
+"t": "h",
+"l": 6,
+"x": "Our Future Vision"
+},
+{
+"t": "p",
+"x": "Building on our 25-year legacy in strategic sectors, Teko Global Vision Group is expanding into next-generation engineering solutions and advanced healthcare technologies. Leveraging our deep sourcing network in China and globally, we aim to support Pakistan’s critical infrastructure development, including energy and government projects, with world-class materials, equipment, and integrated logistics. In the healthcare sector, we are expanding into cancer medicine and oncology, equipping cancer hospitals-under government, and private sectors with advanced diagnostic and therapeutic devices. This includes MRI and CT scanners, cancer medicine equipment (pet-ct, spect-ct, Cyclotrons), radiopharmaceuticals (cancer medicines and production devices), and radiotherapy solutions like Linear Accelerators. We are also strengthening our role in local manufacturing, technology transfer, and supply chain integration to support Pakistan’s journey toward self- reliance in strategic sectors. We remain committed to supporting Pakistan’s national development and the fight against cancer by providing the world’s most advanced technology."
+}
+]
+},
+"turnkey-projects": {
+"title": "Turnkey Projects",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "TRANSFORMING IDEAS INTO REALITY"
+},
+{
+"t": "p",
+"x": "We are specialists in advanced solutions for the manufacture of high value-added components in the most demanding industrial sectors."
+},
+{
+"t": "p",
+"x": "We have solid experience in advanced machining processes, and we design customized solutions adapted to each specific need together with leading companies in their sector. These solutions range from preliminary engineering work, studies of machining processes, production simulation studies, technical specifications of the equipment, requirements of facilities and the human resources required to operate the production line."
+},
+{
+"t": "p",
+"x": "We provide fully automated solutions that integrate manufacturing and inspection equipment with robotised part handling systems, managed by our own control system."
+},
+{
+"t": "p",
+"x": "We take charge and are ultimately responsible for the installation and commissioning of projects in any part of the world."
+},
+{
+"t": "p",
+"x": "As soon as the system is in operation, we supply our own equipment and processes monitoring infrastructure that perform a diagnosis in case of errors, preventive maintenance of the equipment and continuous optimization of machine operation and machining process conditions."
+},
+{
+"t": "p",
+"x": "Collaborative work from idea to implementation, committed throughout the project."
+},
+{
+"t": "p",
+"x": "WE TAKE CARE OF:"
+},
+{
+"t": "ul",
+"items": [
+"The definition of the production flow",
+"The definition of the machining process",
+"Equipment specifications",
+"Simulation of the production process",
+"Simulation of the machining process",
+"Installation requirements"
+]
+}
+]
+},
+"optical-and-acoustic-measurement": {
+"title": "OPTICAL AND ACOUSTIC MEASUREMENT",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "OPTICAL AND ACOUSTIC MEASUREMENT"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Sound level meters"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Noise dosimeter"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Microphones"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Acoustic calibrator"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Accelerometers"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Vibration sensors"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Vibration meters"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Noise analyzers"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Other acoustic and optical measurement equipment"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Miscellaneous sensors"
+}
+]
+},
+"railways": {
+"title": "RAILWAYS",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "RAILWAYS"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Specialists in the supply of unique solutions for the manufacture and maintenance of rolling stock components"
+},
+{
+"t": "h",
+"l": 2,
+"x": "DID YOU KNOW..."
+},
+{
+"t": "p",
+"x": "We offer comprehensive solutions for machining processes, inspection and assembly of axles, wheels, wheelsets, engine block and bogies, and for preventive, corrective and predictive maintenance of rolling stock."
+},
+{
+"t": "p",
+"x": "We have solid experience in manufacturing processes and in the development of specific equipment incorporated with the latest technology that ensure full compliance with production and quality requirements demanded in the railway sector."
+},
+{
+"t": "h",
+"l": 2,
+"x": "APPLICATIONS"
+},
+{
+"t": "p",
+"x": "BOGIE"
+},
+{
+"t": "p",
+"x": "Milling boring. High-performance solutions for bogie machining."
+},
+{
+"t": "p",
+"x": "DEPOT EQUIPMENT"
+},
+{
+"t": "p",
+"x": "GEARBOX"
+},
+{
+"t": "p",
+"x": "Milling boring. High-precision results in the machining of gearbox."
+},
+{
+"t": "p",
+"x": "MOTOR BLOCK"
+},
+{
+"t": "p",
+"x": "Milling boring. Complete machining of motor block."
+}
+]
+},
+"industrial": {
+"title": "INDUSTRIAL & MANUFACTURING SOLUTIONS",
+"blocks": [
+{
+"t": "p",
+"x": "INDUSTRIAL & MANUFACTURING SOLUTIONS"
+},
+{
+"t": "p",
+"x": "Sector Overview"
+},
+{
+"t": "p",
+"x": "Teko Global Vision Group supplies advanced industrial equipment and solutions for manufacturing, automation, oil & gas, and heavy industry. With 25 years of deep presence in China and direct access to leading industrial manufacturers, we deliver high-quality machinery, automation systems, and engineering solutions."
+},
+{
+"t": "p",
+"x": "A- Key Capabilities"
+},
+{
+"t": "p",
+"x": "Capability"
+},
+{
+"t": "p",
+"x": "Description"
+},
+{
+"t": "p",
+"x": "Automation & Robotics"
+},
+{
+"t": "p",
+"x": "CNC machines, industrial robots, and automation systems for manufacturing"
+},
+{
+"t": "p",
+"x": "Hydraulics & Pneumatics"
+},
+{
+"t": "p",
+"x": "Complete hydraulic and pneumatic systems and components"
+},
+{
+"t": "p",
+"x": "Industrial Machinery"
+},
+{
+"t": "p",
+"x": "Comprehensive range of heavy machinery and material handling equipment"
+},
+{
+"t": "p",
+"x": "Pumps, Motors & Valves"
+},
+{
+"t": "p",
+"x": "Wide range of industrial pumps, motors, and valves for process control"
+},
+{
+"t": "p",
+"x": "Custom Solutions"
+},
+{
+"t": "p",
+"x": "Custom-engineered industrial equipment for specific applications"
+},
+{
+"t": "p",
+"x": "B- Solutions We Provide"
+},
+{
+"t": "p",
+"x": "Solution"
+},
+{
+"t": "p",
+"x": "Description"
+},
+{
+"t": "p",
+"x": "Key Applications"
+},
+{
+"t": "p",
+"x": "Automation & Robotics"
+},
+{
+"t": "p",
+"x": "CNC machines, industrial robots, PLCs, HMIs, and automation control systems"
+},
+{
+"t": "p",
+"x": "Precision manufacturing, material handling, assembly, welding"
+},
+{
+"t": "p",
+"x": "Hydraulics & Pneumatics"
+},
+{
+"t": "p",
+"x": "Power packs, pumps, motors, valves, cylinders, and compressed air systems"
+},
+{
+"t": "p",
+"x": "Construction, material handling, industrial machinery"
+},
+{
+"t": "p",
+"x": "Industrial Machinery"
+},
+{
+"t": "p",
+"x": "Heavy machinery, material handling equipment, and specialized industrial equipment"
+},
+{
+"t": "p",
+"x": "Construction, mining, manufacturing, logistics"
+},
+{
+"t": "p",
+"x": "Pumps, Motors & Valves"
+},
+{
+"t": "p",
+"x": "Centrifugal pumps, positive displacement pumps, AC/DC motors, industrial valves"
+},
+{
+"t": "p",
+"x": "Water treatment, chemical processing, oil & gas, power plants"
+},
+{
+"t": "p",
+"x": "High-Grade Materials"
+},
+{
+"t": "p",
+"x": "Alloy steel, stainless steel, superalloys, titanium, and tool steel"
+},
+{
+"t": "p",
+"x": "Critical components, high-temperature applications, corrosion-resistant service"
+},
+{
+"t": "p",
+"x": "C- Our Advantage"
+},
+{
+"t": "p",
+"x": "25 Years Deep in China"
+},
+{
+"t": "p",
+"x": "Official Representative"
+},
+{
+"t": "p",
+"x": "Integrated Logistics"
+},
+{
+"t": "p",
+"x": "Custom Engineering"
+},
+{
+"t": "p",
+"x": "Full Quality Assurance"
+},
+{
+"t": "p",
+"x": "Direct access to leading industrial manufacturers"
+},
+{
+"t": "p",
+"x": "Authorized partner of leading industrial equipment manufacturers"
+},
+{
+"t": "p",
+"x": "Tashkur Logistics ensures timely delivery"
+},
+{
+"t": "p",
+"x": "Capability to provide custom-engineered solutions"
+},
+{
+"t": "p",
+"x": "Comprehensive testing and certification"
+}
+]
+},
+"mining-industry": {
+"title": "MINING INDUSTRY",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Mining Industry"
+},
+{
+"t": "p",
+"x": "Whether you need reliable chemicals or instruments to keep your mining process moving forward, you can find the products here. When your mining processes include the optimisation of fluid handling and flow control, our Teko’s family of products provides you with innovative peristaltic pump technologies to help you improve performance efficiencies to your extraction processes."
+}
+]
+},
+"repair-services": {
+"title": "Repair Services",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Repair Services"
+},
+{
+"t": "p",
+"x": "Teko Corporation has implemented a new policy regarding repairs. To have repairs received and evaluated in a timely manner we are asking you to complete our “Repair Return Form.” This will enable our technicians to better diagnose problems and repair your items more effectively."
+},
+{
+"t": "p",
+"x": "Make sure to include shipping information if the item is being sent via carrier. If items are customer drop off, please make sure the form is filled out prior to the drop off. With drop off items, please hand deliver the form to a Teko employee. Teko Corporation would like to thank you in advance for your cooperation."
+}
+]
+},
+"automation": {
+"title": "AUTOMATION",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Automation"
+},
+{
+"t": "h",
+"l": 3,
+"x": "PLCs"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Safety relays"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Temperature control"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Temperature regulators"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Valve controllers"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Pump controllers"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Generator set controllers"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Remote terminal units"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Other controllers and regulators"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Terminal"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Indicators"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Displays"
+}
+]
+},
+"automotive": {
+"title": "AUTOMOTIVE",
+"blocks": [
+{
+"t": "h",
+"l": 1,
+"x": "AUTOMOTIVE"
+},
+{
+"t": "h",
+"l": 5,
+"x": "Specialists in the supply of advanced solutions for the manufacture of automotive components"
+},
+{
+"t": "h",
+"l": 1,
+"x": "DID YOU KNOW"
+},
+{
+"t": "p",
+"x": "We have a wealth of experience in the field of automotives dating back six decades ago, a period in which we have contributed to the development of technologically advanced solutions that respond to the challenges of the sector and that now faces the challenge of finding solutions in the field of digital manufacturing. We design, develop and manufacture external and internal cylindrical grinding machines, centerless grinding machines and lathes for various applications such as crankshafts, camshafts, JV Joins, gearbox shafts, shafts for diesel injection pumps or steering rack components, with strict adherence to the most stringent international approval regulations in the automotive sector. In the 60 years working for the automotive industry sector, we have developed standalone machines and complete lines for machining components always applying the latest technology."
+},
+{
+"t": "h",
+"l": 1,
+"x": "APPLICATIONS"
+},
+{
+"t": "p",
+"x": "ABS PUMP SHAFTS"
+},
+{
+"t": "p",
+"x": "BEARING RINGS"
+},
+{
+"t": "p",
+"x": "CROSS SPIDERS"
+},
+{
+"t": "p",
+"x": "CV JOINTS"
+}
+]
+},
+"electronic-components": {
+"title": "INDUSTRIAL & MANUFACTURING SOLUTIONS",
+"blocks": [
+{
+"t": "p",
+"x": "INDUSTRIAL & MANUFACTURING SOLUTIONS"
+},
+{
+"t": "p",
+"x": "Sector Overview"
+},
+{
+"t": "p",
+"x": "Teko Global Vision Group supplies advanced industrial equipment and solutions for manufacturing, automation, oil & gas, and heavy industry."
+},
+{
+"t": "p",
+"x": "A. Automation & Robotics"
+},
+{
+"t": "p",
+"x": "Advanced automation and robotics solutions for industrial manufacturing."
+},
+{
+"t": "p",
+"x": "Product Category"
+},
+{
+"t": "p",
+"x": "Key Products"
+},
+{
+"t": "p",
+"x": "Applications"
+},
+{
+"t": "p",
+"x": "CNC Machines"
+},
+{
+"t": "p",
+"x": "CNC mills, CNC lathes, multi-axis machining centers, CNC grinders, CNC EDM machines"
+},
+{
+"t": "p",
+"x": "Precision manufacturing, aerospace components, automotive parts, mold making"
+},
+{
+"t": "p",
+"x": "Industrial Robots"
+},
+{
+"t": "p",
+"x": "Articulated robots, SCARA robots, collaborative robots, Cartesian robots, delta robots"
+},
+{
+"t": "p",
+"x": "Material handling, welding, assembly, painting, palletizing"
+},
+{
+"t": "p",
+"x": "Automation Systems"
+},
+{
+"t": "p",
+"x": "PLCs, HMIs, sensors, actuators, control systems, VFD panels"
+},
+{
+"t": "p",
+"x": "Process automation, machine control, factory automation, industrial control"
+},
+{
+"t": "p",
+"x": "B. Hydraulics & Pneumatics"
+},
+{
+"t": "p",
+"x": "Complete hydraulic and pneumatic systems and components."
+},
+{
+"t": "p",
+"x": "Product Category"
+},
+{
+"t": "p",
+"x": "Key Products"
+},
+{
+"t": "p",
+"x": "Applications"
+},
+{
+"t": "p",
+"x": "Hydraulic Systems"
+},
+{
+"t": "p",
+"x": "Power packs, hydraulic pumps, hydraulic motors, hydraulic valves, hydraulic accumulators, hydraulic cylinders"
+},
+{
+"t": "p",
+"x": "Construction equipment, material handling, industrial machinery, marine applications"
+},
+{
+"t": "p",
+"x": "Pneumatic Systems"
+},
+{
+"t": "p",
+"x": "Compressors, pneumatic actuators, pneumatic valves, pneumatic cylinders, compressed air treatment systems"
+},
+{
+"t": "p",
+"x": "Factory automation, material handling, packaging, assembly lines"
+},
+{
+"t": "p",
+"x": "Hydraulic Components"
+},
+{
+"t": "p",
+"x": "Pumps, valves, cylinders, motors, accumulators, filters, hoses, fittings"
+},
+{
+"t": "p",
+"x": "Various industrial applications, mobile hydraulics, stationary hydraulics"
+},
+{
+"t": "p",
+"x": "C. Pumps, Motors & Valves"
+},
+{
+"t": "p",
+"x": "Comprehensive range of industrial pumps, motors, and valves."
+},
+{
+"t": "p",
+"x": "Product Category"
+},
+{
+"t": "p",
+"x": "Key Products"
+},
+{
+"t": "p",
+"x": "Applications"
+},
+{
+"t": "p",
+"x": "Industrial Pumps"
+},
+{
+"t": "p",
+"x": "Centrifugal pumps, positive displacement pumps, gear pumps, screw pumps, diaphragm pumps, chemical pumps"
+},
+{
+"t": "p",
+"x": "Water treatment, chemical processing, oil & gas, power plants, mining"
+},
+{
+"t": "p",
+"x": "Industrial Motors"
+},
+{
+"t": "p",
+"x": "AC motors, DC motors, servo motors, stepper motors, high-voltage motors, explosion-proof motors"
+},
+{
+"t": "p",
+"x": "Industrial drives, conveyor systems, pump drives, compressor drives"
+},
+{
+"t": "p",
+"x": "Valves"
+},
+{
+"t": "p",
+"x": "Gate valves, ball valves, butterfly valves, globe valves, check valves, control valves, safety valves"
+},
+{
+"t": "p",
+"x": "Process control, fluid isolation, flow regulation, safety systems"
+},
+{
+"t": "p",
+"x": "D. Industrial Machinery"
+},
+{
+"t": "p",
+"x": "Comprehensive range of industrial machinery."
+},
+{
+"t": "p",
+"x": "Product Category"
+},
+{
+"t": "p",
+"x": "Key Products"
+},
+{
+"t": "p",
+"x": "Applications"
+},
+{
+"t": "p",
+"x": "Heavy Machinery"
+},
+{
+"t": "p",
+"x": "Excavators, loaders, bulldozers, cranes, aerial access platforms"
+},
+{
+"t": "p",
+"x": "Construction, mining, material handling"
+},
+{
+"t": "p",
+"x": "Material Handling"
+},
+{
+"t": "p",
+"x": "Conveyor systems, forklifts, pallet jacks, storage systems, automated guided vehicles"
+},
+{
+"t": "p",
+"x": "Warehousing, logistics, manufacturing, distribution centers"
+},
+{
+"t": "p",
+"x": "Specialized Equipment"
+},
+{
+"t": "p",
+"x": "Custom-engineered industrial equipment, specialized process machinery, customized manufacturing solutions"
+},
+{
+"t": "p",
+"x": "Various industrial processes, custom manufacturing, special applications"
+},
+{
+"t": "p",
+"x": "High-Grade Steel & Alloys"
+},
+{
+"t": "p",
+"x": "E. Alloy Steel"
+},
+{
+"t": "p",
+"x": "Product Category & Standard"
+},
+{
+"t": "p",
+"x": "Key Properties"
+},
+{
+"t": "p",
+"x": "Typical Applications"
+},
+{
+"t": "p",
+"x": "AISI 4140 (Cr-Mo)"
+},
+{
+"t": "p",
+"x": "ASTM A29"
+},
+{
+"t": "p",
+"x": "High strength, toughness, fatigue & wear resistance"
+},
+{
+"t": "p",
+"x": "Shafts, spindles, crankshafts, heavy-duty parts"
+},
+{
+"t": "p",
+"x": "4340 (Ni-Cr-Mo)"
+},
+{
+"t": "p",
+"x": "DIN 1.6582 / JIS SNCM8"
+},
+{
+"t": "p",
+"x": "Extremely high strength, toughness, and hardenability"
+},
+{
+"t": "p",
+"x": "Aircraft landing gear, heavy-duty shafts, gears"
+},
+{
+"t": "p",
+"x": "AISI 8620 (Ni-Cr-Mo)"
+},
+{
+"t": "p",
+"x": "ASTM A29"
+},
+{
+"t": "p",
+"x": "Case-hardening steel with good core toughness"
+},
+{
+"t": "p",
+"x": "Gears, camshafts, bearings, automotive components"
+},
+{
+"t": "p",
+"x": "AISI 9310 (Ni-Cr-Mo)"
+},
+{
+"t": "p",
+"x": "ASTM A29"
+},
+{
+"t": "p",
+"x": "High hardenability, excellent fatigue resistance"
+},
+{
+"t": "p",
+"x": "Aerospace gears, helicopter transmissions, high-stress components"
+},
+{
+"t": "p",
+"x": "F. High-Strength Low-Alloy (HSLA) Steel"
+},
+{
+"t": "p",
+"x": "Product Category & Standard"
+},
+{
+"t": "p",
+"x": "Key Properties"
+},
+{
+"t": "p",
+"x": "Typical Applications"
+},
+{
+"t": "p",
+"x": "ASTM A572 Grade 50"
+},
+{
+"t": "p",
+"x": "ASTM A572"
+},
+{
+"t": "p",
+"x": "Higher strength-to-weight vs mild steel, good weldability"
+},
+{
+"t": "p",
+"x": "Buildings, heavy equipment, wind towers, bridges"
+},
+{
+"t": "p",
+"x": "ASTM A709 Grade 50"
+},
+{
+"t": "p",
+"x": "ASTM A709"
+},
+{
+"t": "p",
+"x": "Weathering steel with enhanced corrosion resistance"
+},
+{
+"t": "p",
+"x": "Bridges, structural steelwork, offshore platforms"
+},
+{
+"t": "p",
+"x": "S355 (EN 10025)"
+},
+{
+"t": "p",
+"x": "EN 10025"
+},
+{
+"t": "p",
+"x": "High yield strength, good weldability"
+},
+{
+"t": "p",
+"x": "Construction, cranes, bridges, structural members"
+},
+{
+"t": "p",
+"x": "G. Stainless Steel"
+},
+{
+"t": "p",
+"x": "Grade & Type"
+},
+{
+"t": "p",
+"x": "Key Properties"
+},
+{
+"t": "p",
+"x": "Typical Applications"
+},
+{
+"t": "p",
+"x": "304 (18/8)"
+},
+{
+"t": "p",
+"x": "Austenitic"
+},
+{
+"t": "p",
+"x": "Excellent corrosion resistance, ductile, cryogenic toughness"
+},
+{
+"t": "p",
+"x": "Tanks, pressure vessels, railings, furnace sheets"
+},
+{
+"t": "p",
+"x": "316/316L"
+},
+{
+"t": "p",
+"x": "Austenitic"
+},
+{
+"t": "p",
+"x": "Superior corrosion resistance (added Mo), excellent weldability"
+},
+{
+"t": "p",
+"x": "Chemical processing, marine environments, food processing"
+},
+{
+"t": "p",
+"x": "321"
+},
+{
+"t": "p",
+"x": "Austenitic (Ti-stabilized)"
+},
+{
+"t": "p",
+"x": "Resistance to intergranular corrosion, high-temperature stability"
+},
+{
+"t": "p",
+"x": "Aerospace exhaust systems, heat exchangers, expansion joints"
+},
+{
+"t": "p",
+"x": "347"
+},
+{
+"t": "p",
+"x": "Austenitic (Nb-stabilized)"
+},
+{
+"t": "p",
+"x": "Excellent high-temperature strength, prevents sensitization"
+},
+{
+"t": "p",
+"x": "High-temperature service, aircraft applications, chemical processing"
+},
+{
+"t": "p",
+"x": "H. Nickel-Based Superalloys"
+},
+{
+"t": "p",
+"x": "Grade & Type"
+},
+{
+"t": "p",
+"x": "Key Properties"
+},
+{
+"t": "p",
+"x": "Typical Applications"
+},
+{
+"t": "p",
+"x": "Inconel 625"
+},
+{
+"t": "p",
+"x": "Ni-Cr-Mo"
+},
+{
+"t": "p",
+"x": "Excellent corrosion resistance, high strength, good weldability"
+},
+{
+"t": "p",
+"x": "Aircraft ducting, heat exchangers, seawater components"
+},
+{
+"t": "p",
+"x": "Inconel 718"
+},
+{
+"t": "p",
+"x": "Ni-Cr-Fe"
+},
+{
+"t": "p",
+"x": "High strength up to 700°C, excellent creep resistance"
+},
+{
+"t": "p",
+"x": "Jet engines, gas turbines, rocket motors, reactors"
+},
+{
+"t": "p",
+"x": "Incoloy 825"
+},
+{
+"t": "p",
+"x": "Ni-Fe-Cr"
+},
+{
+"t": "p",
+"x": "Excellent resistance to reducing and oxidizing acids"
+},
+{
+"t": "p",
+"x": "Chemical processing, oil & gas, fuel reprocessing"
+},
+{
+"t": "p",
+"x": "Hastelloy C-276"
+},
+{
+"t": "p",
+"x": "Ni-Mo-Cr"
+},
+{
+"t": "p",
+"x": "Outstanding corrosion resistance in severe environments"
+},
+{
+"t": "p",
+"x": "Chemical processing, pollution control, pulp & paper"
+},
+{
+"t": "p",
+"x": "I. Titanium Alloys"
+},
+{
+"t": "p",
+"x": "Grade & Type"
+},
+{
+"t": "p",
+"x": "Key Properties"
+},
+{
+"t": "p",
+"x": "Typical Applications"
+},
+{
+"t": "p",
+"x": "Grade 2"
+},
+{
+"t": "p",
+"x": "Commercially Pure"
+},
+{
+"t": "p",
+"x": "Good corrosion resistance, formability, weldability"
+},
+{
+"t": "p",
+"x": "Heat exchangers, chemical processing, marine components"
+},
+{
+"t": "p",
+"x": "Grade 5 (Ti-6Al-4V)"
+},
+{
+"t": "p",
+"x": "Alpha-Beta"
+},
+{
+"t": "p",
+"x": "High strength-to-weight ratio, excellent corrosion resistance"
+},
+{
+"t": "p",
+"x": "Aerospace structures, aircraft components, medical implants"
+},
+{
+"t": "p",
+"x": "J. Tool & Die Steel"
+},
+{
+"t": "p",
+"x": "Product Category & Standard"
+},
+{
+"t": "p",
+"x": "Key Properties"
+},
+{
+"t": "p",
+"x": "Typical Applications"
+},
+{
+"t": "p",
+"x": "D2 (1.2379)"
+},
+{
+"t": "p",
+"x": "ASTM A681 / DIN"
+},
+{
+"t": "p",
+"x": "High carbon, high chromium, excellent wear resistance"
+},
+{
+"t": "p",
+"x": "Cold work dies, punches, cutting tools, forming tools"
+},
+{
+"t": "p",
+"x": "H13 (1.2344)"
+},
+{
+"t": "p",
+"x": "ASTM A681 / DIN"
+},
+{
+"t": "p",
+"x": "Hot work tool steel, high toughness, good thermal fatigue resistance"
+},
+{
+"t": "p",
+"x": "Hot extrusion dies, die casting dies, forging tools"
+},
+{
+"t": "p",
+"x": "O1 (1.2510)"
+},
+{
+"t": "p",
+"x": "ASTM A681 / DIN"
+},
+{
+"t": "p",
+"x": "Oil-hardening, good toughness and wear resistance"
+},
+{
+"t": "p",
+"x": "Blanking dies, forming dies, shear blades"
+},
+{
+"t": "p",
+"x": "M2 (High-Speed Steel)"
+},
+{
+"t": "p",
+"x": "ASTM A600"
+},
+{
+"t": "p",
+"x": "High red hardness, good wear resistance"
+},
+{
+"t": "p",
+"x": "Cutting tools, drills, milling cutters"
+},
+{
+"t": "p",
+"x": "Product Forms & Supply Capabilities"
+},
+{
+"t": "p",
+"x": "Form"
+},
+{
+"t": "p",
+"x": "Typical Specifications"
+},
+{
+"t": "p",
+"x": "Applications"
+},
+{
+"t": "p",
+"x": "Plates & Sheets"
+},
+{
+"t": "p",
+"x": "Thickness: 1mm – 300mm; Width: up to 3000mm"
+},
+{
+"t": "p",
+"x": "Pressure vessels, structural components, armoured panels"
+},
+{
+"t": "p",
+"x": "Bars & Rounds"
+},
+{
+"t": "p",
+"x": "Diameter: 6mm – 850mm"
+},
+{
+"t": "p",
+"x": "Shafts, fasteners, structural members, forgings"
+},
+{
+"t": "p",
+"x": "Pipes & Tubes"
+},
+{
+"t": "p",
+"x": "OD: 4mm – 76mm; Wall: 0.2mm – 7mm"
+},
+{
+"t": "p",
+"x": "High-temperature piping, heat exchangers, hydraulic systems"
+},
+{
+"t": "p",
+"x": "Forgings"
+},
+{
+"t": "p",
+"x": "Custom shapes and sizes"
+},
+{
+"t": "p",
+"x": "Turbine discs, gears, flanges, custom components"
+}
+]
+}
+}
